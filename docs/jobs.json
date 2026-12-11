@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T18:59:23+00:00",
- "run_id": "2026-12-09T185642Z",
+ "generated": "2026-12-11T22:00:30+00:00",
+ "run_id": "2026-12-11T215750Z",
  "jobs": [
   {
    "uid": "3d7a2dc372bb7e16",
@@ -14,7 +14,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 60,
    "score_reasons": [
@@ -38,7 +38,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 56,
    "score_reasons": [
@@ -48,6 +48,52 @@
     "+ Budapest / Hungary"
    ],
    "is_new": false
+  },
+  {
+   "uid": "86aec10d27a46f08",
+   "company_id": "citi",
+   "company": "Citi",
+   "category": "Finance",
+   "title": "Operations Support Analyst",
+   "url": "https://jobs.citi.com/job/budapest/operations-support-analyst/287/104448990400",
+   "location": "Budapest, Budapest, Hungary",
+   "posted": "",
+   "source": "html",
+   "match": 1,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 49,
+   "score_reasons": [
+    "+ title: analyst",
+    "+ skills: automation, economics, derivatives / ISDA, data visualisation +2",
+    "+ entry-level (in description)",
+    "+ Budapest / Hungary"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "f2b1ce4a86c2c20f",
+   "company_id": "accenture",
+   "company": "Accenture",
+   "category": "Consulting",
+   "title": "Read full job description",
+   "url": "https://www.accenture.com/hu-en/careers/jobdetails?id=R00380715_en&title=German+Speaking+-+Geospatial+Consultant+%7C+Esri+ArcGIS%2C+QGIS%2C+FME",
+   "location": "Hungary",
+   "posted": "",
+   "source": "browser",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 47,
+   "score_reasons": [
+    "+ skills: Python, data governance, data quality, automation +4",
+    "+ entry-level (in description)",
+    "+ Budapest / Hungary",
+    "+ German valued"
+   ],
+   "is_new": true
   },
   {
    "uid": "7c54b6252259e77c",
@@ -61,7 +107,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 47,
    "score_reasons": [
@@ -85,7 +131,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 46,
    "score_reasons": [
@@ -108,7 +154,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 45,
    "score_reasons": [
@@ -131,7 +177,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 44,
    "score_reasons": [
@@ -155,7 +201,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 42,
    "score_reasons": [
@@ -178,7 +224,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 42,
    "score_reasons": [
@@ -201,7 +247,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 41,
    "score_reasons": [
@@ -224,7 +270,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 40,
    "score_reasons": [
@@ -247,7 +293,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 40,
    "score_reasons": [
@@ -270,7 +316,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 39,
    "score_reasons": [
@@ -295,7 +341,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 39,
    "score_reasons": [
@@ -318,35 +364,12 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 39,
    "score_reasons": [
     "+ title: consultant",
     "+ skills: migration, APIs / web data, Excel, research +1",
-    "+ Budapest / Hungary"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "68722c536a81af28",
-   "company_id": "citi",
-   "company": "Citi",
-   "category": "Finance",
-   "title": "Benefits Operations Analyst",
-   "url": "https://jobs.citi.com/job/budapest/benefits-operations-analyst/287/103813644928",
-   "location": "Budapest, Budapest, Hungary",
-   "posted": "",
-   "source": "html",
-   "match": 1,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 38,
-   "score_reasons": [
-    "+ title: analyst",
-    "+ skills: Excel, banking / financial services",
-    "+ entry-level (in description)",
     "+ Budapest / Hungary"
    ],
    "is_new": false
@@ -363,34 +386,11 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 38,
    "score_reasons": [
     "+ title: AI / ML",
-    "+ Budapest / Hungary",
-    "− title only (page not read)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "07ef76459e4c4019",
-   "company_id": "pwc-cee",
-   "company": "PwC",
-   "category": "Consulting",
-   "title": "Cybersecurity Tanácsadó Gyakornok",
-   "url": "https://jobs-cee.pwc.com/hu/hu/job/767423WD/Cybersecurity-Tanácsadó-Gyakornok",
-   "location": "Location Budapest, Magyarország",
-   "posted": "",
-   "source": "browser",
-   "match": 1,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 38,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ entry-level",
     "+ Budapest / Hungary",
     "− title only (page not read)"
    ],
@@ -408,7 +408,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 38,
    "score_reasons": [
@@ -420,26 +420,24 @@
    "is_new": false
   },
   {
-   "uid": "88250a6f6f1ab992",
-   "company_id": "accenture",
-   "company": "Accenture",
+   "uid": "ce19f2aaccf33a59",
+   "company_id": "pwc-cee",
+   "company": "PwC",
    "category": "Consulting",
-   "title": "Read full job description",
-   "url": "https://www.accenture.com/hu-en/careers/jobdetails?id=R00368454_en&title=Geospatial+Data+Engineer",
-   "location": "Hungary",
+   "title": "Medior AI Engineer",
+   "url": "https://jobs-cee.pwc.com/hu/hu/job/682581WD/Medior-AI-Engineer",
+   "location": "Location Budapest, Magyarország",
    "posted": "",
    "source": "browser",
-   "match": 0,
+   "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
-   "score": 37,
+   "score": 38,
    "score_reasons": [
-    "+ skills: Python, data governance, data quality, automation +4",
-    "+ entry-level (in description)",
+    "+ title: AI / ML",
     "+ Budapest / Hungary",
-    "+ German valued",
-    "− implies experience: 'mid-level'"
+    "− title only (page not read)"
    ],
    "is_new": false
   },
@@ -455,7 +453,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 37,
    "score_reasons": [
@@ -477,7 +475,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -500,7 +498,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -523,7 +521,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -546,7 +544,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -569,7 +567,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -592,7 +590,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 35,
    "score_reasons": [
@@ -616,7 +614,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 34,
    "score_reasons": [
@@ -639,7 +637,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 34,
    "score_reasons": [
@@ -662,7 +660,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 34,
    "score_reasons": [
@@ -684,7 +682,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 33,
    "score_reasons": [
@@ -707,7 +705,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 33,
    "score_reasons": [
@@ -729,7 +727,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -752,7 +750,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -774,7 +772,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -798,13 +796,36 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 32,
    "score_reasons": [
     "+ title: consultant",
     "+ skills: Excel",
     "+ entry-level (in description)",
+    "+ German valued"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "d5fdd3d7ef65a7e6",
+   "company_id": "accenture",
+   "company": "Accenture",
+   "category": "Consulting",
+   "title": "Read full job description",
+   "url": "https://www.accenture.com/hu-en/careers/jobdetails?id=R00364910_en&title=Industrial+Automation+Engineer+Intern",
+   "location": "Hungary",
+   "posted": "",
+   "source": "browser",
+   "match": 0,
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 32,
+   "score_reasons": [
+    "+ skills: Python, automation, digital transformation",
+    "+ entry-level (in description)",
+    "+ Budapest / Hungary",
     "+ German valued"
    ],
    "is_new": false
@@ -821,7 +842,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -844,7 +865,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -867,7 +888,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 30,
    "score_reasons": [
@@ -890,7 +911,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 30,
    "score_reasons": [
@@ -913,7 +934,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 29,
    "score_reasons": [
@@ -936,7 +957,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 29,
    "score_reasons": [
@@ -958,7 +979,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 28,
    "score_reasons": [
@@ -980,7 +1001,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 28,
    "score_reasons": [
@@ -1001,7 +1022,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 28,
    "score_reasons": [
@@ -1023,7 +1044,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 28,
    "score_reasons": [
@@ -1045,7 +1066,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1055,7 +1076,7 @@
     "+ Budapest / Hungary",
     "− implies experience: 'experienced consultant'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "6f4d4cad6fa06dea",
@@ -1069,7 +1090,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1091,7 +1112,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1109,11 +1130,11 @@
    "title": "People Analytics and Systems Analyst",
    "url": "https://careers.formlabs.com/job/8384126/apply/?gh_jid=8384126",
    "location": "Somerville, MA",
-   "posted": "2026-11-12",
+   "posted": "2026-12-11",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1135,7 +1156,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1157,37 +1178,13 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 27,
    "score_reasons": [
     "+ skills: policy analysis, EU affairs, data visualisation, research",
     "+ entry-level (in description)",
     "+ Budapest / Hungary"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "31791c6c4390ea59",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "Bankfióki tanácsadó - Budapest Régió",
-   "url": "https://karrier.erstebank.hu/allas/bankfioki-tanacsado-budapest-regio-9092/44",
-   "location": "Budapest",
-   "posted": "2026-11-30",
-   "source": "hrxml",
-   "match": 1,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 26,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ skills: banking / financial services",
-    "+ entry-level (in description)",
-    "+ Budapest / Hungary",
-    "− implies experience: 'releváns szakmai tapasztalat'"
    ],
    "is_new": false
   },
@@ -1203,7 +1200,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1225,7 +1222,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1247,7 +1244,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1271,7 +1268,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1295,7 +1292,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1317,7 +1314,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1341,7 +1338,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1363,7 +1360,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1385,35 +1382,13 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 26,
    "score_reasons": [
     "+ title: consultant",
     "+ skills: banking / financial services",
     "+ entry-level (in description)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "61a8b7d8fbfd53d9",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "Vállalati Hitelellenőrzés gyakornok",
-   "url": "https://karrier.erstebank.hu/allas/vallalati-hitelellenorzes-gyakornok-9081/44",
-   "location": "Hungary",
-   "posted": "2026-11-20",
-   "source": "hrxml",
-   "match": 1,
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 25,
-   "score_reasons": [
-    "+ skills: automation, banking / financial services",
-    "+ entry-level",
-    "+ Budapest / Hungary"
    ],
    "is_new": false
   },
@@ -1429,7 +1404,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 25,
    "score_reasons": [
@@ -1439,6 +1414,28 @@
    "is_new": false
   },
   {
+   "uid": "3fec055c61e0f6b8",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "IT folyamat szabályozó gyakornok",
+   "url": "https://karrier.erstebank.hu/allas/it-folyamat-szabalyozo-gyakornok-9105/44",
+   "location": "Hungary",
+   "posted": "2026-12-11",
+   "source": "hrxml",
+   "match": 1,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 24,
+   "score_reasons": [
+    "+ skills: banking / financial services, digital transformation",
+    "+ entry-level",
+    "+ Budapest / Hungary"
+   ],
+   "is_new": true
+  },
+  {
    "uid": "e8fa457933212c80",
    "company_id": "formlabs",
    "company": "Formlabs",
@@ -1446,11 +1443,11 @@
    "title": "German speaking - Technical Support Specialist (fresh STEM grads)",
    "url": "https://careers.formlabs.com/job/8468982/apply/?gh_jid=8468982",
    "location": "Budapest, Hungary",
-   "posted": "2026-12-09",
+   "posted": "2026-12-11",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1459,7 +1456,7 @@
     "+ Budapest / Hungary",
     "+ German valued"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "f1bda0039c5943ec",
@@ -1473,7 +1470,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1495,7 +1492,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1518,7 +1515,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1540,7 +1537,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1558,11 +1555,11 @@
    "title": "Operations Systems Analyst",
    "url": "https://careers.formlabs.com/job/8359876/apply/?gh_jid=8359876",
    "location": "Somerville, MA",
-   "posted": "2026-11-23",
+   "posted": "2026-12-10",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 23,
    "score_reasons": [
@@ -1585,7 +1582,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 23,
    "score_reasons": [
@@ -1606,7 +1603,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 23,
    "score_reasons": [
@@ -1628,7 +1625,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 23,
    "score_reasons": [
@@ -1636,6 +1633,28 @@
     "+ entry-level"
    ],
    "is_new": false
+  },
+  {
+   "uid": "4c388f8d34eb2a96",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "PR gyakornok",
+   "url": "https://karrier.erstebank.hu/allas/pr-gyakornok-9106/44",
+   "location": "Budapest",
+   "posted": "2026-12-11",
+   "source": "hrxml",
+   "match": 1,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 22,
+   "score_reasons": [
+    "+ skills: banking / financial services",
+    "+ entry-level",
+    "+ Budapest / Hungary"
+   ],
+   "is_new": true
   },
   {
    "uid": "cfdaf6af84ff707b",
@@ -1649,7 +1668,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1671,7 +1690,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1693,7 +1712,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1716,7 +1735,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1738,7 +1757,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1760,7 +1779,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1782,7 +1801,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1793,18 +1812,18 @@
    "is_new": false
   },
   {
-   "uid": "e8d3b9fe5d31344b",
+   "uid": "f1c5b9c327c064d2",
    "company_id": "erste",
    "company": "Erste Bank Hungary",
    "category": "Finance",
-   "title": "IT Alkalmazásüzemeltető - Pénzforgalmi rendszerek",
-   "url": "https://karrier.erstebank.hu/allas/it-alkalmazasuzemelteto-penzforgalmi-rendszerek-9099/44",
+   "title": "IT Alkalmazásüzemeltető - HPE Nonstop",
+   "url": "https://karrier.erstebank.hu/allas/it-alkalmazasuzemelteto-hpe-nonstop-9099/44",
    "location": "Hungary",
    "posted": "2026-12-03",
    "source": "hrxml",
    "match": 0,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1826,14 +1845,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
     "+ skills: Python, automation, digital transformation, SQL (learning)",
     "+ entry-level"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "f7433e1940118f18",
@@ -1847,7 +1866,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1870,7 +1889,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1892,7 +1911,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1914,7 +1933,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1936,7 +1955,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1960,7 +1979,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1982,7 +2001,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -2006,7 +2025,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2028,7 +2047,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2049,7 +2068,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2057,29 +2076,6 @@
     "+ entry-level (in description)",
     "+ remote / EU-wide",
     "+ German valued"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "7a5c74e319107d64",
-   "company_id": "ey",
-   "company": "EY",
-   "category": "Consulting",
-   "title": "Senior Consultant - Financial Services Risk Management",
-   "url": "https://careers.ey.com/ey/job/Budapest-Senior-Consultant-Financial-Services-Risk-Management-1132/1456323233/",
-   "location": "Budapest, HU, 1132",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 20,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ skills: Python, statistics, econometrics / causal inference, economics +4",
-    "+ Budapest / Hungary",
-    "− senior title"
    ],
    "is_new": false
   },
@@ -2095,7 +2091,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2116,7 +2112,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2137,7 +2133,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2159,7 +2155,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2180,7 +2176,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2201,7 +2197,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2222,7 +2218,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2243,34 +2239,13 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 19,
    "score_reasons": [
     "+ skills: banking / financial services, SQL (learning)",
     "+ entry-level (in description)",
     "+ Budapest / Hungary"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "ecf07fbe2ff701f8",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Hardware R&D Engineering Intern (Winter/Spring 2027)",
-   "url": "https://careers.formlabs.com/job/8172226/apply/?gh_jid=8172226",
-   "location": "Somerville, MA",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 19,
-   "score_reasons": [
-    "+ skills: Python, research, digital transformation",
-    "+ entry-level"
    ],
    "is_new": false
   },
@@ -2286,49 +2261,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 19,
-   "score_reasons": [
-    "+ skills: Python, research, digital transformation",
-    "+ entry-level"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "2102263ed44a145d",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Hardware Systems Integration Intern (Winter/Spring 2027)",
-   "url": "https://careers.formlabs.com/job/8172004/apply/?gh_jid=8172004",
-   "location": "Somerville, MA",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 19,
-   "score_reasons": [
-    "+ skills: Python, research, digital transformation",
-    "+ entry-level"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "5048800646733a21",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Materials Intern (Winter/Spring 2027)",
-   "url": "https://careers.formlabs.com/job/8199092/apply/?gh_jid=8199092",
-   "location": "Somerville, MA",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2349,7 +2282,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2371,7 +2304,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2392,7 +2325,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2414,7 +2347,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2436,7 +2369,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2458,7 +2391,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2480,7 +2413,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2502,7 +2435,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2524,7 +2457,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2546,7 +2479,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2568,7 +2501,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2590,7 +2523,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2612,7 +2545,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2634,7 +2567,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2656,7 +2589,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2678,7 +2611,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2700,7 +2633,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2722,7 +2655,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2744,7 +2677,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2766,29 +2699,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 18,
-   "score_reasons": [
-    "+ skills: banking / financial services",
-    "+ entry-level (in description)",
-    "+ Budapest / Hungary"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "b0c8441464381f51",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "Pénzügyi visszaélés elleni szakértő",
-   "url": "https://karrier.erstebank.hu/allas/penzugyi-visszaeles-elleni-szakerto-9042/44",
-   "location": "Hungary",
-   "posted": "2026-10-14",
-   "source": "hrxml",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2806,11 +2717,11 @@
    "title": "Technical Support Specialist - German speaking",
    "url": "https://careers.formlabs.com/job/8220010/apply/?gh_jid=8220010",
    "location": "Budapest, Hungary",
-   "posted": "2026-11-12",
+   "posted": "2026-12-11",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2832,7 +2743,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2840,6 +2751,27 @@
     "+ Budapest / Hungary"
    ],
    "is_new": false
+  },
+  {
+   "uid": "b90de2c23b40e1e0",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Email Content Specialist",
+   "url": "https://careers.formlabs.com/job/8473135/apply/?gh_jid=8473135",
+   "location": "Budapest, Hungary",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 17,
+   "score_reasons": [
+    "+ skills: automation, Excel, digital transformation",
+    "+ Budapest / Hungary"
+   ],
+   "is_new": true
   },
   {
    "uid": "5d3450f51f523f17",
@@ -2853,7 +2785,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 17,
    "score_reasons": [
@@ -2874,7 +2806,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 17,
    "score_reasons": [
@@ -2884,25 +2816,49 @@
    "is_new": false
   },
   {
-   "uid": "ab5ec0878ce9b2d5",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Print Process Intern (Winter/Spring 2027)",
-   "url": "https://careers.formlabs.com/job/8199269/apply/?gh_jid=8199269",
-   "location": "Somerville, MA",
-   "posted": "2026-11-25",
-   "source": "greenhouse",
+   "uid": "ca309d5b631ffc5c",
+   "company_id": "deloitte",
+   "company": "Deloitte",
+   "category": "Consulting",
+   "title": "Senior AI Engineer | Python & Generative AI",
+   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Senior-AI-Engineer-Python-Generative-AI/21386",
+   "location": "",
+   "posted": "",
+   "source": "html",
    "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "active": 1,
-   "score": 17,
+   "score": 16,
    "score_reasons": [
-    "+ skills: Python, digital transformation",
-    "+ entry-level"
+    "+ title: AI / ML",
+    "+ skills: Python, LLMs / GenAI, automation, APIs / web data +2",
+    "− senior title"
    ],
-   "is_new": false
+   "is_new": true
+  },
+  {
+   "uid": "3f1f42dbb6ee0d71",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "Bankfióki tanácsadó - Nyíregyháza",
+   "url": "https://karrier.erstebank.hu/allas/bankfioki-tanacsado-nyiregyhaza-9108/44",
+   "location": "Nyíregyháza",
+   "posted": "2026-12-11",
+   "source": "hrxml",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 16,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ skills: banking / financial services",
+    "+ entry-level (in description)",
+    "− implies experience: 'releváns szakmai tapasztalat'"
+   ],
+   "is_new": true
   },
   {
    "uid": "14670d37fac37bac",
@@ -2916,7 +2872,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2939,7 +2895,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2962,7 +2918,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2985,7 +2941,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3007,7 +2963,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3029,7 +2985,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3050,7 +3006,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3073,7 +3029,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3096,7 +3052,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3119,7 +3075,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3142,7 +3098,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3165,7 +3121,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3186,7 +3142,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3207,7 +3163,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3228,7 +3184,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3249,7 +3205,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3270,7 +3226,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3291,7 +3247,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3312,7 +3268,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3333,7 +3289,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3354,7 +3310,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3375,14 +3331,14 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 15,
    "score_reasons": [
     "+ skills: automation, Excel",
     "+ entry-level"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "5d67313ca556120b",
@@ -3396,7 +3352,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3404,27 +3360,6 @@
     "+ Budapest / Hungary",
     "+ German valued",
     "− 3 years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "cde77da1a5b0595e",
-   "company_id": "eurostat",
-   "company": "Eurostat",
-   "category": "EU & international",
-   "title": "Current vacancy in unit A4 ‘Budget and Financial Management’ - Temporary agent, function group AST",
-   "url": "https://eu-careers.europa.eu/jobs/legal-assistant-procurement-and-grant-procedures-and-support-legal-advice_en",
-   "location": "EU",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 15,
-   "score_reasons": [
-    "+ skills: statistics, economics, EU affairs",
-    "+ remote / EU-wide"
    ],
    "is_new": false
   },
@@ -3440,7 +3375,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3461,7 +3396,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3482,7 +3417,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3503,7 +3438,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3524,7 +3459,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3546,7 +3481,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3554,6 +3489,27 @@
     "+ Budapest / Hungary"
    ],
    "is_new": false
+  },
+  {
+   "uid": "7cd9b4c4db74681f",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Marketing Events Logistics Intern (Winter/Spring 2027)",
+   "url": "https://careers.formlabs.com/job/8439195/apply/?gh_jid=8439195",
+   "location": "Somerville, MA",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 14,
+   "score_reasons": [
+    "+ skills: Excel, research",
+    "+ entry-level"
+   ],
+   "is_new": true
   },
   {
    "uid": "a79caaf1fa1db6c9",
@@ -3567,7 +3523,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3589,7 +3545,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3610,7 +3566,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3632,7 +3588,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3653,7 +3609,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3674,7 +3630,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3695,7 +3651,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3716,7 +3672,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3737,7 +3693,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3758,7 +3714,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3779,7 +3735,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3800,7 +3756,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3821,7 +3777,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3842,33 +3798,12 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
     "+ skills: Python, research, SQL (learning)",
     "+ entry-level (in description)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "39a8be82ece5b224",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Website Content Operations Specialist",
-   "url": "https://careers.formlabs.com/job/8288770/apply/?gh_jid=8288770",
-   "location": "Budapest, Hungary",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 14,
-   "score_reasons": [
-    "+ skills: Excel, digital transformation",
-    "+ Budapest / Hungary"
    ],
    "is_new": false
   },
@@ -3884,12 +3819,35 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 14,
    "score_reasons": [
     "+ skills: policy analysis",
     "+ Budapest / Hungary"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "e652e1a3736d947d",
+   "company_id": "citi",
+   "company": "Citi",
+   "category": "Finance",
+   "title": "Finance Risk 1LOD Senior Analyst",
+   "url": "https://jobs.citi.com/job/budapest/finance-risk-1lod-senior-analyst/287/103116668624",
+   "location": "Budapest, Budapest, Hungary",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 13,
+   "score_reasons": [
+    "+ title: analyst",
+    "+ skills: Python, economics, data visualisation, Excel +2",
+    "+ Budapest / Hungary",
+    "− senior title"
    ],
    "is_new": false
   },
@@ -3905,7 +3863,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 13,
    "score_reasons": [
@@ -3926,7 +3884,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 13,
    "score_reasons": [
@@ -3947,7 +3905,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 13,
    "score_reasons": [
@@ -3968,7 +3926,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -3989,7 +3947,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4010,7 +3968,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4031,7 +3989,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4052,7 +4010,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4073,7 +4031,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4094,7 +4052,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4116,7 +4074,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4137,7 +4095,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4159,7 +4117,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4181,7 +4139,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4203,7 +4161,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4224,33 +4182,12 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
     "+ title: associate",
     "+ skills: digital transformation"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "87c66c2fa9c35cd2",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Industrial Design Intern (Winter/Spring 2027)",
-   "url": "https://careers.formlabs.com/job/8172232/apply/?gh_jid=8172232",
-   "location": "Somerville, MA",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 12,
-   "score_reasons": [
-    "+ skills: digital transformation",
-    "+ entry-level"
    ],
    "is_new": false
   },
@@ -4266,7 +4203,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4287,7 +4224,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4309,7 +4246,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4330,7 +4267,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4351,7 +4288,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4372,14 +4309,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
     "+ skills: Python",
     "+ entry-level (in description)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "2cdb547b066917b0",
@@ -4393,7 +4330,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4414,7 +4351,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4435,7 +4372,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4456,7 +4393,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4477,7 +4414,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4498,7 +4435,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4519,7 +4456,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4540,7 +4477,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4561,7 +4498,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4570,6 +4507,68 @@
     "− implies experience: 'track record of'"
    ],
    "is_new": false
+  },
+  {
+   "uid": "c9765b1c27314094",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "1st Shift Production Specialist",
+   "url": "https://careers.formlabs.com/job/8356750/apply/?gh_jid=8356750",
+   "location": "Millbury, OH",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 10,
+   "score_reasons": [
+    "+ skills: Excel, digital transformation",
+    "+ entry-level (in description)"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "7c053e16f1094435",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "2nd Shift Production Specialist",
+   "url": "https://careers.formlabs.com/job/8473197/apply/?gh_jid=8473197",
+   "location": "Millbury, OH",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 10,
+   "score_reasons": [
+    "+ skills: Excel, digital transformation",
+    "+ entry-level (in description)"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "0013fdfb2d0364e2",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Industrial Design Intern (Summer 2027)",
+   "url": "https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744",
+   "location": "Somerville, MA",
+   "posted": "2026-12-11",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 10,
+   "score_reasons": [
+    "+ entry-level"
+   ],
+   "is_new": true
   },
   {
    "uid": "428f3abb7eca3851",
@@ -4583,7 +4582,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4603,7 +4602,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4623,7 +4622,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4643,7 +4642,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4664,7 +4663,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4685,75 +4684,12 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
     "+ Budapest / Hungary",
     "− title only (page not read)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "bbe4d0523af508d3",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "1st Shift Production Specialist",
-   "url": "https://careers.formlabs.com/job/8203818/apply/?gh_jid=8203818",
-   "location": "Perrysburg, OH",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 10,
-   "score_reasons": [
-    "+ skills: Excel, digital transformation",
-    "+ entry-level (in description)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "b58dc1e2c0cc9a57",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "2nd Shift Production Specialist",
-   "url": "https://careers.formlabs.com/job/8203819/apply/?gh_jid=8203819",
-   "location": "Perrysburg, OH",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 10,
-   "score_reasons": [
-    "+ skills: Excel, digital transformation",
-    "+ entry-level (in description)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "f75d220229c8ce40",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Recruiting Coordinator",
-   "url": "https://careers.formlabs.com/job/8226247/apply/?gh_jid=8226247",
-   "location": "Somerville, MA",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 10,
-   "score_reasons": [
-    "+ skills: Excel, digital transformation",
-    "+ entry-level (in description)"
    ],
    "is_new": false
   },
@@ -4769,7 +4705,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4789,7 +4725,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4809,7 +4745,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4829,7 +4765,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4849,7 +4785,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4869,7 +4805,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4889,7 +4825,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4909,7 +4845,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4930,7 +4866,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4950,7 +4886,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4970,7 +4906,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4990,7 +4926,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -5011,7 +4947,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -5032,7 +4968,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -5052,7 +4988,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -5072,7 +5008,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -5093,13 +5029,37 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 10,
    "score_reasons": [
     "+ Budapest / Hungary"
    ],
    "is_new": false
+  },
+  {
+   "uid": "2f1d527668c26447",
+   "company_id": "ecb",
+   "company": "ECB",
+   "category": "EU & international",
+   "title": "Trainee Czech Translator",
+   "url": "https://talent.ecb.europa.eu/careers/JobDetail/Trainee-Czech-Translator/15465",
+   "location": "EU",
+   "posted": "",
+   "source": "html",
+   "match": 1,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 9,
+   "score_reasons": [
+    "+ skills: economics, Excel, digital transformation",
+    "+ entry-level",
+    "+ remote / EU-wide",
+    "+ German valued",
+    "− requires Czech"
+   ],
+   "is_new": true
   },
   {
    "uid": "598eb35270dd6360",
@@ -5113,7 +5073,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 9,
    "score_reasons": [
@@ -5121,6 +5081,27 @@
     "+ entry-level (in description)"
    ],
    "is_new": false
+  },
+  {
+   "uid": "af836bf99219b368",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "Prémium bankár - Nyíregyháza",
+   "url": "https://karrier.erstebank.hu/allas/premium-bankar-nyiregyhaza-9107/44",
+   "location": "Nyíregyháza",
+   "posted": "2026-12-11",
+   "source": "hrxml",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 8,
+   "score_reasons": [
+    "+ skills: banking / financial services",
+    "+ entry-level (in description)"
+   ],
+   "is_new": true
   },
   {
    "uid": "14da71a85fbe79e4",
@@ -5134,14 +5115,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
     "+ skills: digital transformation",
     "+ entry-level (in description)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "cd4346c4e6f111bf",
@@ -5155,14 +5136,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
     "+ skills: digital transformation",
     "+ entry-level (in description)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "5d28f9dcc15577f7",
@@ -5176,7 +5157,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5185,7 +5166,7 @@
     "+ entry-level (in description)",
     "− implies experience: 'proven experience'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "61328bd810842081",
@@ -5199,7 +5180,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5222,7 +5203,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5245,7 +5226,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5266,7 +5247,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5287,7 +5268,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5308,7 +5289,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5331,7 +5312,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5352,28 +5333,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 8,
-   "score_reasons": [
-    "+ skills: digital transformation",
-    "+ entry-level (in description)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "1ec7175f03f85bf1",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Packaging Specialist - 1st or 2nd Shifts",
-   "url": "https://careers.formlabs.com/job/8402426/apply/?gh_jid=8402426",
-   "location": "Perrysburg, OH",
-   "posted": "2026-11-19",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5394,7 +5354,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5417,7 +5377,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5440,7 +5400,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5461,7 +5421,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5482,35 +5442,12 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
     "+ skills: banking / financial services",
     "+ entry-level (in description)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "84489e2f6a29c623",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "Rendszerszervező - Bankbiztosítási terület",
-   "url": "https://karrier.erstebank.hu/allas/rendszerszervezo-bankbiztositasi-terulet-9060/44",
-   "location": "Hungary",
-   "posted": "2026-10-29",
-   "source": "hrxml",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 8,
-   "score_reasons": [
-    "+ skills: APIs / web data, banking / financial services, digital transformation, SQL (learning)",
-    "+ entry-level (in description)",
-    "+ Budapest / Hungary",
-    "− 3 years experience"
    ],
    "is_new": false
   },
@@ -5526,7 +5463,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5547,7 +5484,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5568,7 +5505,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5590,7 +5527,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5611,7 +5548,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 7,
    "score_reasons": [
@@ -5633,7 +5570,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 7,
    "score_reasons": [
@@ -5656,7 +5593,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 7,
    "score_reasons": [
@@ -5679,7 +5616,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 7,
    "score_reasons": [
@@ -5689,6 +5626,46 @@
     "− implies experience: 'track record of'"
    ],
    "is_new": false
+  },
+  {
+   "uid": "d70e2c2a891a4e30",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "3D Model Coordinator",
+   "url": "https://careers.formlabs.com/job/8446453/apply/?gh_jid=8446453",
+   "location": "Somerville, MA",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 6,
+   "score_reasons": [
+    "+ entry-level (in description)"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "4a951b3fddd8a5a9",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Facilities Technician",
+   "url": "https://careers.formlabs.com/job/8473362/apply/?gh_jid=8473362",
+   "location": "Somerville, MA",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 6,
+   "score_reasons": [
+    "+ entry-level (in description)"
+   ],
+   "is_new": true
   },
   {
    "uid": "6060ffc43293e25f",
@@ -5702,7 +5679,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5712,7 +5689,7 @@
     "+ German valued",
     "− senior title"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "5818c667b2578af5",
@@ -5726,7 +5703,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5746,7 +5723,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5766,7 +5743,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5786,7 +5763,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5806,7 +5783,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5826,7 +5803,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5848,7 +5825,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5868,7 +5845,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5888,7 +5865,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5912,7 +5889,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5935,7 +5912,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5956,7 +5933,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5976,7 +5953,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5998,7 +5975,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6018,7 +5995,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6040,7 +6017,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6060,7 +6037,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6080,7 +6057,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6100,13 +6077,35 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 6,
    "score_reasons": [
     "+ entry-level (in description)"
    ],
    "is_new": false
+  },
+  {
+   "uid": "8816e2b2c48be801",
+   "company_id": "alteo",
+   "company": "ALTEO",
+   "category": "Energy",
+   "title": "Számviteli koordinátor",
+   "url": "https://karrier.alteo.hu/job/Budapest-Sz%C3%A1mviteli-koordin%C3%A1tor-1117/1380608555/",
+   "location": "Város Budapest",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 5,
+   "score_reasons": [
+    "+ skills: automation, banking / financial services",
+    "+ Budapest / Hungary",
+    "− implies experience: 'több éves'"
+   ],
+   "is_new": true
   },
   {
    "uid": "6bd6980227e5b8c0",
@@ -6120,7 +6119,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 5,
    "score_reasons": [
@@ -6143,7 +6142,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 5,
    "score_reasons": [
@@ -6165,7 +6164,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 4,
    "score_reasons": [
@@ -6175,26 +6174,6 @@
     "+ German valued",
     "− senior title",
     "− 3 years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "e3481d906ade2b6e",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Packaging Specialist - 2nd Shift",
-   "url": "https://careers.formlabs.com/job/8265659/apply/?gh_jid=8265659",
-   "location": "Perrysburg, OH",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 4,
-   "score_reasons": [
-    "+ skills: Excel, digital transformation"
    ],
    "is_new": false
   },
@@ -6210,7 +6189,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 4,
    "score_reasons": [
@@ -6232,7 +6211,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 4,
    "score_reasons": [
@@ -6252,7 +6231,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6275,7 +6254,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6297,7 +6276,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6319,7 +6298,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6341,7 +6320,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6350,6 +6329,86 @@
     "− implies experience: 'seasoned'"
    ],
    "is_new": false
+  },
+  {
+   "uid": "0efa79d0c1671cdd",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "1st Shift Packaging Specialist",
+   "url": "https://careers.formlabs.com/job/8473206/apply/?gh_jid=8473206",
+   "location": "Millbury, OH",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 2,
+   "score_reasons": [
+    "+ skills: digital transformation"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "c2dda30614fb38db",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "2nd Shift Packaging Specialist",
+   "url": "https://careers.formlabs.com/job/8473207/apply/?gh_jid=8473207",
+   "location": "Millbury, OH",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 2,
+   "score_reasons": [
+    "+ skills: digital transformation"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "bf9f93a2621e0deb",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Packaging Specialist",
+   "url": "https://careers.formlabs.com/job/8356707/apply/?gh_jid=8356707",
+   "location": "Millbury, OH",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 2,
+   "score_reasons": [
+    "+ skills: digital transformation"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "d1dd68095edf9731",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Packaging Specialist - 1st or 2nd Shift",
+   "url": "https://careers.formlabs.com/job/8473208/apply/?gh_jid=8473208",
+   "location": "Millbury, OH",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 2,
+   "score_reasons": [
+    "+ skills: digital transformation"
+   ],
+   "is_new": true
   },
   {
    "uid": "09418d07b998ed0f",
@@ -6363,13 +6422,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 2,
    "score_reasons": [
     "+ skills: digital transformation"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "679e2c4e95552601",
@@ -6383,13 +6442,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 2,
    "score_reasons": [
     "+ skills: digital transformation"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "b341538af6b4daf4",
@@ -6403,7 +6462,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6423,7 +6482,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6443,7 +6502,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6467,7 +6526,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6491,51 +6550,11 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 2,
    "score_reasons": [
     "+ skills: Excel"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "73562fcfc55209ec",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Packaging Specialist",
-   "url": "https://careers.formlabs.com/job/8289584/apply/?gh_jid=8289584",
-   "location": "Perrysburg, OH",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 2,
-   "score_reasons": [
-    "+ skills: digital transformation"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "9b8c0e5e53ff8366",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Packaging Specialist - 1st Shift",
-   "url": "https://careers.formlabs.com/job/8347776/apply/?gh_jid=8347776",
-   "location": "Perrysburg, OH",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 2,
-   "score_reasons": [
-    "+ skills: digital transformation"
    ],
    "is_new": false
   },
@@ -6551,7 +6570,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 1,
    "score_reasons": [
@@ -6573,7 +6592,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 1,
    "score_reasons": [
@@ -6582,6 +6601,72 @@
     "− implies experience: 'track record of'"
    ],
    "is_new": false
+  },
+  {
+   "uid": "9f849e8739290003",
+   "company_id": "citi",
+   "company": "Citi",
+   "category": "Finance",
+   "title": "Non-Financial Risk Management Group Manager",
+   "url": "https://jobs.citi.com/job/belfast/non-financial-risk-management-group-manager/287/104434856192",
+   "location": "Multiple Locations",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: Excel",
+    "− senior title",
+    "− implies experience: 'proven experience'"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "d388bfea01571595",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Immigration - Materials Sourcing Lead",
+   "url": "https://careers.formlabs.com/job/8319126/apply/?gh_jid=8319126",
+   "location": "Somerville, MA",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: migration",
+    "− senior title",
+    "− 3 years experience"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "0f6bda37163cb9f1",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Senior Mechanical Engineer",
+   "url": "https://careers.formlabs.com/job/8471967/apply/?gh_jid=8471967",
+   "location": "Boston, MA",
+   "posted": "2026-12-10",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: Python, research",
+    "− senior title",
+    "− field you excluded"
+   ],
+   "is_new": true
   },
   {
    "uid": "4a5e152d50427b8a",
@@ -6595,7 +6680,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6605,7 +6690,7 @@
     "− senior title",
     "− 7+ years experience"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "2ef736410e894819",
@@ -6619,7 +6704,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6630,7 +6715,7 @@
     "− 3 years experience",
     "− implies experience: 'experienced professional', 'previous experience in a'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "4bdb0c4145c3cd64",
@@ -6644,14 +6729,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ Budapest / Hungary",
     "− requires Italian"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "324836c86aa84cc7",
@@ -6665,14 +6750,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: automation, data visualisation, Excel, banking / financial services +1",
     "− senior title"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "9b4e9c85cf326894",
@@ -6686,7 +6771,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6695,7 +6780,7 @@
     "+ Budapest / Hungary",
     "− requires Italian"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "a3694cde6d6fa85f",
@@ -6709,7 +6794,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6717,7 +6802,7 @@
     "− 5+ years experience",
     "− implies experience: 'demonstrated experience'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "74003d0dabeb2c35",
@@ -6731,7 +6816,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6739,7 +6824,7 @@
     "− 5+ years experience",
     "− implies experience: 'demonstrated experience'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "9af176188db9f0e8",
@@ -6753,7 +6838,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6761,7 +6846,7 @@
     "+ entry-level",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "759c153b94f7f952",
@@ -6775,7 +6860,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6783,7 +6868,7 @@
     "+ entry-level (in description)",
     "− implies experience: 'proven experience'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "06d8ad94aded21a8",
@@ -6797,14 +6882,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "36646e2b1729990e",
@@ -6818,14 +6903,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "115f77d707b16551",
@@ -6839,7 +6924,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6847,7 +6932,7 @@
     "+ entry-level (in description)",
     "− implies experience: 'proven experience'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "53ae8896a55d1b91",
@@ -6861,7 +6946,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6870,7 +6955,7 @@
     "− senior title",
     "− implies experience: 'strong experience'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "f2c34cf449d804e3",
@@ -6884,7 +6969,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6893,7 +6978,7 @@
     "− senior title",
     "− implies experience: 'strong experience'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "aaaa75b05bf2b879",
@@ -6907,14 +6992,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: automation, digital transformation",
     "− senior title"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "135a88a936d3420e",
@@ -6928,7 +7013,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6936,7 +7021,7 @@
     "− senior title",
     "− implies experience: 'track record of'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "4a29524f8ec3c74b",
@@ -6950,14 +7035,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: Python, automation, SQL (learning)",
     "− senior title"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "fba0efe4bce34b73",
@@ -6971,14 +7056,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "e6cd3bf3625eb31d",
@@ -6992,14 +7077,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "8d871a8c71828135",
@@ -7013,14 +7098,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "c8b10522d1329358",
@@ -7034,14 +7119,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "da49167ceb643fc3",
@@ -7055,14 +7140,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "48954910941d06be",
@@ -7076,14 +7161,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "955141f75e0ea27c",
@@ -7097,14 +7182,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "989306ddb6c2417b",
@@ -7118,14 +7203,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "15e1a59430d96a8b",
@@ -7139,14 +7224,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "67b728a04577ca36",
@@ -7160,7 +7245,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7170,7 +7255,7 @@
     "− field you excluded",
     "− title only (page not read)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "bfe0ebe254da9242",
@@ -7184,7 +7269,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7206,7 +7291,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7229,7 +7314,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7250,7 +7335,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7273,7 +7358,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7297,7 +7382,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7319,7 +7404,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7341,7 +7426,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7363,7 +7448,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7386,7 +7471,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7400,50 +7485,22 @@
    "is_new": false
   },
   {
-   "uid": "25894520f6d0ee9d",
+   "uid": "d794283e1dd20e9b",
    "company_id": "ey",
    "company": "EY",
    "category": "Consulting",
-   "title": "IT Audit Manager",
-   "url": "https://careers.ey.com/ey/job/Budapest-IT-Audit-Manager-1132/1462476933/",
+   "title": "Fenntarthatósági Auditor",
+   "url": "https://careers.ey.com/ey/job/Budapest-Fenntarthat%C3%B3s%C3%A1gi-Auditor-1132/1410887933/",
    "location": "Budapest, HU, 1132",
    "posted": "",
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
-    "+ skills: economics, SQL (learning)",
     "+ Budapest / Hungary",
-    "− senior title",
-    "− 5+ years experience",
-    "− implies experience: 'proven experience', 'solid experience'",
-    "− field you excluded"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "521e1ed8f2822938",
-   "company_id": "ey",
-   "company": "EY",
-   "category": "Consulting",
-   "title": "Senior IT Auditor",
-   "url": "https://careers.ey.com/ey/job/Budapest-Senior-IT-Auditor-1132/1462468433/",
-   "location": "Budapest, HU, 1132",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: economics, Excel, digital transformation, SQL (learning)",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− 3 years experience",
     "− field you excluded"
    ],
    "is_new": false
@@ -7456,11 +7513,11 @@
    "title": "Global Commodity Manager",
    "url": "https://careers.formlabs.com/job/8439451/apply/?gh_jid=8439451",
    "location": "Somerville, MA",
-   "posted": "2026-12-07",
+   "posted": "2026-12-09",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7481,7 +7538,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7508,7 +7565,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7529,7 +7586,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7552,7 +7609,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7575,7 +7632,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7598,7 +7655,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7618,7 +7675,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7639,7 +7696,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7660,7 +7717,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7681,7 +7738,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7702,7 +7759,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7711,30 +7768,6 @@
     "− senior title",
     "− 3 years experience",
     "− field you excluded"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "b393870c0782aa4b",
-   "company_id": "ey",
-   "company": "EY",
-   "category": "Consulting",
-   "title": "Senior Global Immigration Consultant",
-   "url": "https://careers.ey.com/ey/job/Budapest-Senior-Global-Immigration-Consultant-1132/1460938433/",
-   "location": "Budapest, HU, 1132",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ skills: migration, APIs / web data, Excel, research +1",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− implies experience: 'people management'"
    ],
    "is_new": false
   },
@@ -7750,7 +7783,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7773,7 +7806,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7795,7 +7828,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7817,7 +7850,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7841,7 +7874,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7865,7 +7898,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7889,7 +7922,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7910,7 +7943,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7930,7 +7963,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7953,7 +7986,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7977,7 +8010,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8001,7 +8034,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8021,7 +8054,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8042,7 +8075,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8063,7 +8096,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8084,7 +8117,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8108,7 +8141,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [],
@@ -8126,7 +8159,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8148,7 +8181,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [],
@@ -8166,7 +8199,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8189,7 +8222,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [],
@@ -8207,7 +8240,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8231,7 +8264,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8240,53 +8273,6 @@
     "+ Budapest / Hungary",
     "− senior title",
     "− implies experience: 'demonstrated experience', 'experienced professional'"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "87727a2d4997fea4",
-   "company_id": "citi",
-   "company": "Citi",
-   "category": "Finance",
-   "title": "Payroll Transformation Lead Analyst (One-Year Fixed Term)",
-   "url": "https://jobs.citi.com/job/budapest/payroll-transformation-lead-analyst-one-year-fixed-term/287/102161065168",
-   "location": "Budapest, Budapest, Hungary",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ title: analyst",
-    "+ skills: LLMs / GenAI, automation, econometrics / causal inference, data visualisation +4",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− implies experience: 'proven track record', 'extensive experience'",
-    "− field you excluded"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "433fa2c5610f65f8",
-   "company_id": "deloitte",
-   "company": "Deloitte",
-   "category": "Consulting",
-   "title": "Senior Cloud Security Engineer (CSPM / DevSecOps)",
-   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Senior-Cloud-Security-Engineer-CSPM-DevSecOps/20699",
-   "location": "",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: Python, automation, data visualisation, Git +2",
-    "− senior title",
-    "− 4 years experience"
    ],
    "is_new": false
   },
@@ -8302,7 +8288,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8324,7 +8310,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8348,7 +8334,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8372,7 +8358,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8393,7 +8379,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8415,7 +8401,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8436,7 +8422,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8459,7 +8445,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8483,7 +8469,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8503,7 +8489,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8525,7 +8511,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8546,37 +8532,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: Excel",
     "+ entry-level (in description)",
     "− requires Chinese"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "2a6cbb34a3e6d304",
-   "company_id": "ey",
-   "company": "EY",
-   "category": "Consulting",
-   "title": "Immigration Manager - Budapest",
-   "url": "https://careers.ey.com/ey/job/Budapest-Immigration-Manager-Budapest-1132/1457322333/",
-   "location": "Budapest, HU, 1132",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: migration, Excel",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− 5+ years experience",
-    "− implies experience: 'proven ability'"
    ],
    "is_new": false
   },
@@ -8592,7 +8554,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8615,7 +8577,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8638,7 +8600,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8664,7 +8626,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8687,7 +8649,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8706,11 +8668,11 @@
    "title": "Technical Support Specialist - French speaking (fresh STEM grads)",
    "url": "https://careers.formlabs.com/job/8385242/apply/?gh_jid=8385242",
    "location": "Budapest, Hungary",
-   "posted": "2026-11-13",
+   "posted": "2026-12-11",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8733,7 +8695,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8756,7 +8718,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8779,7 +8741,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8788,31 +8750,6 @@
     "+ Budapest / Hungary",
     "− senior title",
     "− 5+ years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "0ce7e159d969a51a",
-   "company_id": "citi",
-   "company": "Citi",
-   "category": "Finance",
-   "title": "Senior Business Analyst - Cash Management & Liquidity",
-   "url": "https://jobs.citi.com/job/budapest/senior-business-analyst-cash-management-and-liquidity/287/103154224704",
-   "location": "Budapest, Budapest, Hungary",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ title: business / strategy analyst",
-    "+ skills: automation, APIs / web data, Excel, banking / financial services +1",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− 3 years experience",
-    "− implies experience: 'proven experience'"
    ],
    "is_new": false
   },
@@ -8828,7 +8765,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8843,25 +8780,26 @@
    "is_new": false
   },
   {
-   "uid": "0043368f653fa854",
+   "uid": "6f1ee374631eb8ab",
    "company_id": "ey",
    "company": "EY",
    "category": "Consulting",
-   "title": "Senior Reward Advisor - Budapest",
-   "url": "https://careers.ey.com/ey/job/Budapest-Senior-Reward-Advisor-Budapest-1132/1455633933/",
+   "title": "Global Payroll Implementation Manager",
+   "url": "https://careers.ey.com/ey/job/Budapest-Global-Payroll-Implementation-Manager-1132/1430132633/",
    "location": "Budapest, HU, 1132",
    "posted": "",
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
-    "+ skills: economics, data visualisation, Excel, research",
+    "+ skills: data quality, automation, Excel, digital transformation",
     "+ Budapest / Hungary",
     "− senior title",
-    "− 3 years experience"
+    "− 5+ years experience",
+    "− field you excluded"
    ],
    "is_new": false
   },
@@ -8877,7 +8815,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8899,7 +8837,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8921,7 +8859,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8944,7 +8882,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8966,7 +8904,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8988,7 +8926,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9010,7 +8948,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9018,6 +8956,31 @@
     "− senior title",
     "− 5+ years experience",
     "− implies experience: 'releváns szakmai tapasztalat'"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "c63d03e14bd33ce7",
+   "company_id": "ey",
+   "company": "EY",
+   "category": "Consulting",
+   "title": "Manager - Tax Reporting and Compliance",
+   "url": "https://careers.ey.com/ey/job/Budapest-Manager-Tax-Reporting-and-Compliance-1132/1435666133/",
+   "location": "Budapest, HU, 1132",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: Excel, digital transformation",
+    "+ Budapest / Hungary",
+    "− senior title",
+    "− 5+ years experience",
+    "− implies experience: 'experience managing team'",
+    "− field you excluded"
    ],
    "is_new": false
   },
@@ -9033,7 +8996,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9057,7 +9020,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9080,7 +9043,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9100,11 +9063,11 @@
    "title": "Technical Support Specialist - Italian speaking",
    "url": "https://careers.formlabs.com/job/8365301/apply/?gh_jid=8365301",
    "location": "Budapest, Hungary",
-   "posted": "2026-12-07",
+   "posted": "2026-12-11",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9126,7 +9089,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9135,31 +9098,6 @@
     "+ Budapest / Hungary",
     "+ German valued",
     "− 5+ years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "534a687057e46fe1",
-   "company_id": "accenture",
-   "company": "Accenture",
-   "category": "Consulting",
-   "title": "Read full job description",
-   "url": "https://www.accenture.com/hu-en/careers/jobdetails?id=R00354145_en&title=Senior+Identity+%26+Access+Consultant+%E2%80%93+Microsoft+Entra+ID+%26+M365+Security",
-   "location": "Hungary",
-   "posted": "",
-   "source": "browser",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: automation, migration, APIs / web data, Excel +1",
-    "+ entry-level (in description)",
-    "+ Budapest / Hungary",
-    "+ German valued",
-    "− 10+ years experience",
-    "− implies experience: 'seasoned', 'proven experience' +1"
    ],
    "is_new": false
   },
@@ -9175,7 +9113,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9200,7 +9138,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9225,7 +9163,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9250,7 +9188,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9258,6 +9196,29 @@
     "+ entry-level",
     "+ Budapest / Hungary",
     "− field you excluded"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "3af1795e6159992a",
+   "company_id": "ey",
+   "company": "EY",
+   "category": "Consulting",
+   "title": "Pénzügyi Számviteli Tanácsadó Manager",
+   "url": "https://careers.ey.com/ey/job/Budapest-P%C3%A9nz%C3%BCgyi-Sz%C3%A1mviteli-Tan%C3%A1csad%C3%B3-Manager-1132/1410892233/",
+   "location": "Budapest, HU, 1132",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ Budapest / Hungary",
+    "− senior title",
+    "− 5+ years experience"
    ],
    "is_new": false
   },
@@ -9273,7 +9234,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9286,24 +9247,27 @@
    "is_new": false
   },
   {
-   "uid": "28f03ac08f1e7ddc",
+   "uid": "511c90ba5cdcfaca",
    "company_id": "ey",
    "company": "EY",
    "category": "Consulting",
-   "title": "Senior Auditor",
-   "url": "https://careers.ey.com/ey/job/Budapest-Senior-Auditor-1132/1423473033/",
+   "title": "Senior Consultant - EMEIA Indirect Tax Compliance",
+   "url": "https://careers.ey.com/ey/job/Budapest-Senior-Consultant-EMEIA-Indirect-Tax-Compliance-1132/1441708633/",
    "location": "Budapest, HU, 1132",
    "posted": "",
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
+    "+ title: consultant",
     "+ skills: economics, Excel",
     "+ Budapest / Hungary",
+    "+ German valued",
     "− senior title",
+    "− 4 years experience",
     "− field you excluded"
    ],
    "is_new": false
@@ -9320,7 +9284,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9330,6 +9294,28 @@
     "− 3 years experience",
     "− implies experience: 'people management'",
     "− field you excluded"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "3094b026f4ee48f9",
+   "company_id": "ey",
+   "company": "EY",
+   "category": "Consulting",
+   "title": "Senior Pénzügyi Számviteli Tanácsadó",
+   "url": "https://careers.ey.com/ey/job/Budapest-Senior-P%C3%A9nz%C3%BCgyi-Sz%C3%A1mviteli-Tan%C3%A1csad%C3%B3-1132/1410833933/",
+   "location": "Budapest, HU, 1132",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ Budapest / Hungary",
+    "− senior title"
    ],
    "is_new": false
   },
@@ -9345,7 +9331,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9361,26 +9347,49 @@
    "is_new": false
   },
   {
-   "uid": "2aa521cf816094bc",
+   "uid": "39fa6db92dee24fe",
    "company_id": "ey",
    "company": "EY",
    "category": "Consulting",
-   "title": "Szenior Adótanácsadó - People Advisory Services",
-   "url": "https://careers.ey.com/ey/job/Budapest-Szenior-Ad%C3%B3tan%C3%A1csad%C3%B3-People-Advisory-Services-1132/1423274333/",
+   "title": "Senior könyvelő",
+   "url": "https://careers.ey.com/ey/job/Budapest-Senior-k%C3%B6nyvel%C5%91-1132/1422082933/",
    "location": "Budapest, HU, 1132",
    "posted": "",
    "source": "html",
-   "match": 1,
+   "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
-    "+ title: consultant",
     "+ skills: Excel",
     "+ Budapest / Hungary",
-    "+ German valued",
+    "− senior title",
     "− 3 years experience",
+    "− implies experience: 'releváns szakmai tapasztalat'",
+    "− field you excluded"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "9ad31aa7f81e4ada",
+   "company_id": "ey",
+   "company": "EY",
+   "category": "Consulting",
+   "title": "Szakmai vezető - Bérszámfejtési csoport",
+   "url": "https://careers.ey.com/ey/job/Budapest-Szakmai-vezet%C5%91-B%C3%A9rsz%C3%A1mfejt%C3%A9si-csoport-1132/1427996833/",
+   "location": "Budapest, HU, 1132",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-11",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ Budapest / Hungary",
+    "− senior title",
+    "− 5+ years experience",
     "− field you excluded"
    ],
    "is_new": false
@@ -9397,7 +9406,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9421,7 +9430,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9444,7 +9453,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9467,7 +9476,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9489,7 +9498,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9508,11 +9517,11 @@
    "title": "Assistant General Counsel, Intellectual Property",
    "url": "https://careers.formlabs.com/job/8349748/apply/?gh_jid=8349748",
    "location": "Somerville, MA",
-   "posted": "2026-12-07",
+   "posted": "2026-12-09",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9533,7 +9542,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9555,7 +9564,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9578,7 +9587,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9598,7 +9607,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9618,7 +9627,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9641,7 +9650,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9662,7 +9671,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9684,7 +9693,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9705,7 +9714,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9726,7 +9735,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9750,7 +9759,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9772,7 +9781,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9795,7 +9804,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9819,7 +9828,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9842,7 +9851,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9863,7 +9872,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9884,7 +9893,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9906,7 +9915,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9928,7 +9937,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9948,7 +9957,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9964,11 +9973,11 @@
    "title": "Head of Intellectual Property",
    "url": "https://careers.formlabs.com/job/8349743/apply/?gh_jid=8349743",
    "location": "Somerville, MA",
-   "posted": "2026-12-07",
+   "posted": "2026-12-09",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9989,7 +9998,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10010,7 +10019,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10031,7 +10040,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10054,7 +10063,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10077,7 +10086,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10099,7 +10108,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10120,7 +10129,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10143,7 +10152,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10164,7 +10173,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10187,7 +10196,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10209,7 +10218,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10230,7 +10239,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10254,7 +10263,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10275,7 +10284,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10296,7 +10305,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10320,7 +10329,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10342,7 +10351,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10362,7 +10371,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10383,7 +10392,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10404,7 +10413,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10427,7 +10436,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10448,7 +10457,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10469,7 +10478,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10490,7 +10499,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10512,7 +10521,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10534,7 +10543,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10555,7 +10564,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10577,7 +10586,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10600,7 +10609,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10622,7 +10631,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10643,7 +10652,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10666,7 +10675,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10687,7 +10696,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10705,61 +10714,17 @@
    "title": "Senior Legal Counsel, Intellectual Property",
    "url": "https://careers.formlabs.com/job/8249177/apply/?gh_jid=8249177",
    "location": "Boston, MA",
-   "posted": "2026-12-07",
+   "posted": "2026-12-09",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "− senior title",
     "− implies experience: 'track record in'"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "738dfbc9f6849e23",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Senior Manager, Digital Strategy",
-   "url": "https://careers.formlabs.com/job/8188473/apply/?gh_jid=8188473",
-   "location": "Somerville, MA",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ title: business / strategy analyst",
-    "+ skills: Excel, digital transformation",
-    "− senior title"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "821ce855185dab63",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Senior Manager, Growth Strategy",
-   "url": "https://careers.formlabs.com/job/8188481/apply/?gh_jid=8188481",
-   "location": "Somerville, MA",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ title: business / strategy analyst",
-    "+ skills: Excel, digital transformation",
-    "− senior title"
    ],
    "is_new": false
   },
@@ -10775,7 +10740,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10798,7 +10763,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10819,7 +10784,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10840,7 +10805,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10861,7 +10826,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10882,7 +10847,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10905,7 +10870,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10926,7 +10891,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10947,7 +10912,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10969,7 +10934,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10990,7 +10955,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11013,7 +10978,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11035,7 +11000,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11057,7 +11022,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11078,7 +11043,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11099,7 +11064,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11123,7 +11088,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11147,7 +11112,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11170,7 +11135,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11194,7 +11159,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11218,7 +11183,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11242,7 +11207,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11265,7 +11230,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11288,7 +11253,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11307,11 +11272,11 @@
    "title": "Technical Support Specialist - French speaking",
    "url": "https://careers.formlabs.com/job/8180697/apply/?gh_jid=8180697",
    "location": "Budapest, Hungary",
-   "posted": "2026-11-12",
+   "posted": "2026-12-11",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11333,7 +11298,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11352,11 +11317,11 @@
    "title": "Technical Support Specialist - Relocation to Budapest",
    "url": "https://careers.formlabs.com/job/8220259/apply/?gh_jid=8220259",
    "location": "Catania, Catania, Italy",
-   "posted": "2026-11-12",
+   "posted": "2026-12-11",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11377,7 +11342,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11400,7 +11365,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11423,7 +11388,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11446,7 +11411,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11469,7 +11434,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11493,7 +11458,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "active": 1,
    "score": 0,
    "score_reasons": [
