@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T22:00:30+00:00",
- "run_id": "2026-12-11T215750Z",
+ "generated": "2026-12-14T22:38:44+00:00",
+ "run_id": "2026-12-14T223554Z",
  "jobs": [
   {
    "uid": "3d7a2dc372bb7e16",
@@ -14,7 +14,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 60,
    "score_reasons": [
@@ -38,7 +38,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 56,
    "score_reasons": [
@@ -61,7 +61,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 49,
    "score_reasons": [
@@ -70,7 +70,7 @@
     "+ entry-level (in description)",
     "+ Budapest / Hungary"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "f2b1ce4a86c2c20f",
@@ -84,7 +84,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 47,
    "score_reasons": [
@@ -93,7 +93,7 @@
     "+ Budapest / Hungary",
     "+ German valued"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "7c54b6252259e77c",
@@ -107,7 +107,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 47,
    "score_reasons": [
@@ -131,7 +131,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 46,
    "score_reasons": [
@@ -154,7 +154,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 45,
    "score_reasons": [
@@ -177,7 +177,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 44,
    "score_reasons": [
@@ -201,7 +201,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 42,
    "score_reasons": [
@@ -224,7 +224,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 42,
    "score_reasons": [
@@ -234,6 +234,28 @@
     "− title only (page not read)"
    ],
    "is_new": false
+  },
+  {
+   "uid": "59c4ea5811f4897d",
+   "company_id": "roland-berger",
+   "company": "Roland Berger",
+   "category": "Consulting",
+   "title": "Ludwig's Entrepreneurial Fellowship: Bringing AI agents to SMEs",
+   "url": "https://www.rolandberger.com/en/join/working-at-roland-berger/blog/Ludwig-s-Entrepreneurial-Fellowship--Bringing-AI-agents-to-SMEs",
+   "location": "",
+   "posted": "",
+   "source": "browser",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 41,
+   "score_reasons": [
+    "+ title: AI / ML",
+    "+ skills: automation, research, digital transformation",
+    "+ entry-level (in description)"
+   ],
+   "is_new": true
   },
   {
    "uid": "c9bdeb95c984f08a",
@@ -247,7 +269,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 41,
    "score_reasons": [
@@ -270,30 +292,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 40,
-   "score_reasons": [
-    "+ title: analyst",
-    "+ skills: data quality, Excel",
-    "+ entry-level (in description)",
-    "+ Budapest / Hungary"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "01aad465d19e3f53",
-   "company_id": "citi",
-   "company": "Citi",
-   "category": "Finance",
-   "title": "Product Control Analyst",
-   "url": "https://jobs.citi.com/job/budapest/product-control-analyst/287/103253774832",
-   "location": "Budapest, Budapest, Hungary",
-   "posted": "",
-   "source": "html",
-   "match": 1,
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 40,
    "score_reasons": [
@@ -316,7 +315,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 39,
    "score_reasons": [
@@ -341,7 +340,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 39,
    "score_reasons": [
@@ -364,7 +363,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 39,
    "score_reasons": [
@@ -386,7 +385,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 38,
    "score_reasons": [
@@ -408,7 +407,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 38,
    "score_reasons": [
@@ -431,7 +430,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 38,
    "score_reasons": [
@@ -453,7 +452,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 37,
    "score_reasons": [
@@ -462,6 +461,29 @@
     "+ entry-level (in description)"
    ],
    "is_new": false
+  },
+  {
+   "uid": "46cf6c17512b9f03",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "Bankfióki hitelezési tanácsadó - Árkád",
+   "url": "https://karrier.erstebank.hu/allas/bankfioki-hitelezesi-tanacsado-arkad-9091/44",
+   "location": "Budapest",
+   "posted": "2026-11-26",
+   "source": "hrxml",
+   "match": 1,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 36,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ skills: banking / financial services",
+    "+ entry-level (in description)",
+    "+ Budapest / Hungary"
+   ],
+   "is_new": true
   },
   {
    "uid": "01cef43b4b5b2c21",
@@ -475,7 +497,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -498,7 +520,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -506,29 +528,6 @@
     "+ entry-level",
     "+ remote / EU-wide",
     "+ German valued"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "55593be46205e8da",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "Bankfióki tanácsadó - Árkád",
-   "url": "https://karrier.erstebank.hu/allas/bankfioki-tanacsado-arkad-9091/44",
-   "location": "Budapest",
-   "posted": "2026-11-26",
-   "source": "hrxml",
-   "match": 1,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 36,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ skills: banking / financial services",
-    "+ entry-level (in description)",
-    "+ Budapest / Hungary"
    ],
    "is_new": false
   },
@@ -544,7 +543,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -567,7 +566,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 36,
    "score_reasons": [
@@ -590,7 +589,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 35,
    "score_reasons": [
@@ -614,7 +613,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 34,
    "score_reasons": [
@@ -637,7 +636,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 34,
    "score_reasons": [
@@ -660,7 +659,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 34,
    "score_reasons": [
@@ -682,7 +681,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 33,
    "score_reasons": [
@@ -705,7 +704,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 33,
    "score_reasons": [
@@ -727,7 +726,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -750,7 +749,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -772,7 +771,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -781,29 +780,6 @@
     "+ entry-level (in description)",
     "+ Budapest / Hungary",
     "− implies experience: 'experienced professional'"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "2bd000a7970b64d6",
-   "company_id": "roland-berger",
-   "company": "Roland Berger",
-   "category": "Consulting",
-   "title": "Exploring consulting for the first time: Filippa’s HERizon Weeks experience",
-   "url": "https://www.rolandberger.com/en/join/working-at-roland-berger/blog/exploring-consulting-for-the-first-time-filippa-s-herizon-weeks-experience",
-   "location": "",
-   "posted": "",
-   "source": "browser",
-   "match": 0,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 32,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ skills: Excel",
-    "+ entry-level (in description)",
-    "+ German valued"
    ],
    "is_new": false
   },
@@ -819,7 +795,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -842,7 +818,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -865,7 +841,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 32,
    "score_reasons": [
@@ -888,7 +864,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 30,
    "score_reasons": [
@@ -911,7 +887,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 30,
    "score_reasons": [
@@ -934,7 +910,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 29,
    "score_reasons": [
@@ -957,7 +933,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 29,
    "score_reasons": [
@@ -979,7 +955,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 28,
    "score_reasons": [
@@ -1001,7 +977,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 28,
    "score_reasons": [
@@ -1022,7 +998,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 28,
    "score_reasons": [
@@ -1044,7 +1020,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 28,
    "score_reasons": [
@@ -1066,7 +1042,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1090,7 +1066,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1112,7 +1088,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1134,7 +1110,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1156,7 +1132,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1178,7 +1154,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 27,
    "score_reasons": [
@@ -1187,6 +1163,30 @@
     "+ Budapest / Hungary"
    ],
    "is_new": false
+  },
+  {
+   "uid": "9c18cdf29b3f6bf4",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "Bankfióki tanácsadó - Kálvin tér",
+   "url": "https://karrier.erstebank.hu/allas/bankfioki-tanacsado-kalvin-ter-9109/44",
+   "location": "Budapest",
+   "posted": "2026-12-14",
+   "source": "hrxml",
+   "match": 1,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 26,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ skills: banking / financial services",
+    "+ entry-level (in description)",
+    "+ Budapest / Hungary",
+    "− implies experience: 'releváns szakmai tapasztalat'"
+   ],
+   "is_new": true
   },
   {
    "uid": "a0cd7ffce28f9f05",
@@ -1200,7 +1200,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1222,7 +1222,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1244,7 +1244,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1268,7 +1268,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1292,7 +1292,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1314,7 +1314,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1338,29 +1338,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 26,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ skills: banking / financial services",
-    "+ entry-level (in description)"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "b7f5286740e5ec38",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "Mikrovállalati tanácsadó - Budaörs",
-   "url": "https://karrier.erstebank.hu/allas/mikrovallalati-tanacsado-budaors-8975/44",
-   "location": "Budaörs",
-   "posted": "2026-09-02",
-   "source": "hrxml",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1382,7 +1360,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 26,
    "score_reasons": [
@@ -1404,7 +1382,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 25,
    "score_reasons": [
@@ -1425,7 +1403,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1433,7 +1411,7 @@
     "+ entry-level",
     "+ Budapest / Hungary"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "e8fa457933212c80",
@@ -1447,7 +1425,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1470,7 +1448,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1492,7 +1470,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1515,7 +1493,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1537,7 +1515,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 24,
    "score_reasons": [
@@ -1559,7 +1537,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 23,
    "score_reasons": [
@@ -1582,7 +1560,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 23,
    "score_reasons": [
@@ -1603,7 +1581,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 23,
    "score_reasons": [
@@ -1625,7 +1603,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 23,
    "score_reasons": [
@@ -1646,7 +1624,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1654,7 +1632,7 @@
     "+ entry-level",
     "+ Budapest / Hungary"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "cfdaf6af84ff707b",
@@ -1668,7 +1646,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1690,7 +1668,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1712,7 +1690,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1735,7 +1713,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1757,7 +1735,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1779,7 +1757,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1801,7 +1779,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 22,
    "score_reasons": [
@@ -1823,7 +1801,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1831,7 +1809,7 @@
     "+ entry-level (in description)",
     "+ Budapest / Hungary"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "4afee9c0300e0e75",
@@ -1845,7 +1823,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1866,7 +1844,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1889,7 +1867,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1911,7 +1889,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1933,7 +1911,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1955,7 +1933,7 @@
    "source": "hrxml",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -1968,18 +1946,18 @@
    "is_new": false
   },
   {
-   "uid": "1ea54016cad90b2c",
+   "uid": "3fe6ee413a545d01",
    "company_id": "eurostat",
    "company": "Eurostat",
    "category": "EU & international",
    "title": "Job opportunities",
-   "url": "https://ec.europa.eu/eurostat/en/about-us/job-opportunities",
+   "url": "https://ec.europa.eu/eurostat/about-us/job-opportunities",
    "location": "EU",
    "posted": "",
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -2001,7 +1979,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 21,
    "score_reasons": [
@@ -2025,7 +2003,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2047,7 +2025,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2068,7 +2046,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2076,6 +2054,29 @@
     "+ entry-level (in description)",
     "+ remote / EU-wide",
     "+ German valued"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "7a5c74e319107d64",
+   "company_id": "ey",
+   "company": "EY",
+   "category": "Consulting",
+   "title": "Senior Consultant - Financial Services Risk Management",
+   "url": "https://careers.ey.com/ey/job/Budapest-Senior-Consultant-Financial-Services-Risk-Management-1132/1456323233/",
+   "location": "Budapest, HU, 1132",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 20,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ skills: Python, statistics, econometrics / causal inference, economics +4",
+    "+ Budapest / Hungary",
+    "− senior title"
    ],
    "is_new": false
   },
@@ -2091,7 +2092,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2112,7 +2113,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2133,7 +2134,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 20,
    "score_reasons": [
@@ -2155,7 +2156,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2176,7 +2177,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2197,7 +2198,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2218,7 +2219,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2239,7 +2240,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2261,7 +2262,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2282,7 +2283,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 19,
    "score_reasons": [
@@ -2304,7 +2305,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2325,7 +2326,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2347,7 +2348,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2369,7 +2370,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2391,7 +2392,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2413,7 +2414,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2435,7 +2436,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2457,7 +2458,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2479,7 +2480,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2501,7 +2502,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2523,7 +2524,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2545,7 +2546,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2567,7 +2568,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2589,7 +2590,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2611,7 +2612,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2633,7 +2634,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2655,7 +2656,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2677,7 +2678,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2699,7 +2700,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2721,7 +2722,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2743,7 +2744,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 18,
    "score_reasons": [
@@ -2751,6 +2752,27 @@
     "+ Budapest / Hungary"
    ],
    "is_new": false
+  },
+  {
+   "uid": "9f4178f43eac9303",
+   "company_id": "deloitte",
+   "company": "Deloitte",
+   "category": "Consulting",
+   "title": "Junior Advisor – R&D Incentives & Government Grants",
+   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Junior-Advisor-R-D-Incentives-Government-Grants/21411",
+   "location": "",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 17,
+   "score_reasons": [
+    "+ skills: economics, research, digital transformation",
+    "+ entry-level"
+   ],
+   "is_new": true
   },
   {
    "uid": "b90de2c23b40e1e0",
@@ -2764,14 +2786,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 17,
    "score_reasons": [
     "+ skills: automation, Excel, digital transformation",
     "+ Budapest / Hungary"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "5d3450f51f523f17",
@@ -2785,7 +2807,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 17,
    "score_reasons": [
@@ -2806,7 +2828,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 17,
    "score_reasons": [
@@ -2814,6 +2836,29 @@
     "+ entry-level"
    ],
    "is_new": false
+  },
+  {
+   "uid": "1b29318da60033e4",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "Bankfióki tanácsadó - Mosonmagyaróvár( határozott időre)",
+   "url": "https://karrier.erstebank.hu/allas/bankfioki-tanacsado-mosonmagyarovar-hatarozott-idore-9110/44",
+   "location": "Mosonmagyaróvár",
+   "posted": "2026-12-14",
+   "source": "hrxml",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 16,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ skills: banking / financial services",
+    "+ entry-level (in description)",
+    "− implies experience: 'releváns szakmai tapasztalat'"
+   ],
+   "is_new": true
   },
   {
    "uid": "ca309d5b631ffc5c",
@@ -2827,7 +2872,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2835,7 +2880,7 @@
     "+ skills: Python, LLMs / GenAI, automation, APIs / web data +2",
     "− senior title"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "3f1f42dbb6ee0d71",
@@ -2849,7 +2894,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2858,7 +2903,7 @@
     "+ entry-level (in description)",
     "− implies experience: 'releváns szakmai tapasztalat'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "14670d37fac37bac",
@@ -2872,7 +2917,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2895,7 +2940,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2918,7 +2963,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2941,7 +2986,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -2963,34 +3008,13 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
     "+ skills: Excel, digital transformation",
     "+ entry-level (in description)",
     "+ German valued"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "588681a234f67c6c",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "3D Digital Manufacturing Technician",
-   "url": "https://careers.formlabs.com/job/8395864/apply/?gh_jid=8395864",
-   "location": "Billerica, MA",
-   "posted": "2026-11-17",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 16,
-   "score_reasons": [
-    "+ skills: Python, automation, digital transformation",
-    "+ entry-level (in description)"
    ],
    "is_new": false
   },
@@ -3006,7 +3030,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3029,7 +3053,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3052,7 +3076,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3075,7 +3099,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3098,7 +3122,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3121,7 +3145,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3142,7 +3166,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3163,7 +3187,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3184,7 +3208,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3205,7 +3229,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3226,7 +3250,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3247,7 +3271,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3268,7 +3292,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3289,7 +3313,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3310,7 +3334,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 16,
    "score_reasons": [
@@ -3318,6 +3342,27 @@
     "+ German valued"
    ],
    "is_new": false
+  },
+  {
+   "uid": "b42c48e3ea355979",
+   "company_id": "eurostat",
+   "company": "Eurostat",
+   "category": "EU & international",
+   "title": "Current vacancy in unit E2 ‘Environmental statistics and accounts; sustainable development’ - Contract agent, function group IV",
+   "url": "https://eu-careers.europa.eu/jobs/statistical-officer-0_en",
+   "location": "EU",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 15,
+   "score_reasons": [
+    "+ skills: statistics, economics, EU affairs",
+    "+ remote / EU-wide"
+   ],
+   "is_new": true
   },
   {
    "uid": "948e40303fcd52a8",
@@ -3331,35 +3376,12 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 15,
    "score_reasons": [
     "+ skills: automation, Excel",
     "+ entry-level"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "5d67313ca556120b",
-   "company_id": "deloitte",
-   "company": "Deloitte",
-   "category": "Consulting",
-   "title": "Vulnerability Management Specialist | Hungary",
-   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Vulnerability-Management-Specialist-Hungary/21337",
-   "location": "",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 15,
-   "score_reasons": [
-    "+ skills: Python, automation, data visualisation, Excel +1",
-    "+ Budapest / Hungary",
-    "+ German valued",
-    "− 3 years experience"
    ],
    "is_new": false
   },
@@ -3375,7 +3397,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3396,7 +3418,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3417,7 +3439,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3438,7 +3460,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3459,7 +3481,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3481,7 +3503,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 15,
    "score_reasons": [
@@ -3489,6 +3511,28 @@
     "+ Budapest / Hungary"
    ],
    "is_new": false
+  },
+  {
+   "uid": "fe374245945d63cc",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "Pénzkezelési ügyintéző - Eger",
+   "url": "https://karrier.erstebank.hu/allas/penzkezelesi-ugyintezo-eger-9111/44",
+   "location": "Eger",
+   "posted": "2026-12-14",
+   "source": "hrxml",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 14,
+   "score_reasons": [
+    "+ skills: banking / financial services",
+    "+ entry-level (in description)",
+    "+ German valued"
+   ],
+   "is_new": true
   },
   {
    "uid": "7cd9b4c4db74681f",
@@ -3502,14 +3546,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
     "+ skills: Excel, research",
     "+ entry-level"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "a79caaf1fa1db6c9",
@@ -3523,7 +3567,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3545,7 +3589,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3566,7 +3610,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3588,7 +3632,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3609,7 +3653,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3630,7 +3674,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3651,7 +3695,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3672,7 +3716,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3693,7 +3737,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3714,7 +3758,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3735,7 +3779,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3756,7 +3800,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3777,7 +3821,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3798,7 +3842,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3819,7 +3863,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 14,
    "score_reasons": [
@@ -3840,7 +3884,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 13,
    "score_reasons": [
@@ -3863,7 +3907,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 13,
    "score_reasons": [
@@ -3884,7 +3928,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 13,
    "score_reasons": [
@@ -3905,7 +3949,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 13,
    "score_reasons": [
@@ -3926,7 +3970,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -3947,7 +3991,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -3968,7 +4012,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -3989,7 +4033,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4010,7 +4054,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4031,7 +4075,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4052,7 +4096,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4074,7 +4118,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4095,7 +4139,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4117,7 +4161,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4139,7 +4183,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4161,7 +4205,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4182,7 +4226,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4203,7 +4247,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4224,7 +4268,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4246,7 +4290,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4267,7 +4311,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4288,7 +4332,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 12,
    "score_reasons": [
@@ -4309,7 +4353,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4330,7 +4374,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4351,7 +4395,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4372,7 +4416,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4393,7 +4437,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4414,7 +4458,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4435,7 +4479,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4456,7 +4500,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4477,7 +4521,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4498,7 +4542,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 11,
    "score_reasons": [
@@ -4507,6 +4551,31 @@
     "− implies experience: 'track record of'"
    ],
    "is_new": false
+  },
+  {
+   "uid": "7369e8f0e365baea",
+   "company_id": "deloitte",
+   "company": "Deloitte",
+   "category": "Consulting",
+   "title": "Consultant | Digital Procurement & Source-to-Pay (Ivalua)",
+   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Consultant-Digital-Procurement-Source-to-Pay-Ivalua/21343",
+   "location": "",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 10,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ skills: data governance, economics, migration, Excel +1",
+    "+ entry-level (in description)",
+    "+ German valued",
+    "− 3 years experience",
+    "− implies experience: 'experienced professional', 'previous experience in a'"
+   ],
+   "is_new": true
   },
   {
    "uid": "c9765b1c27314094",
@@ -4520,14 +4589,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
     "+ skills: Excel, digital transformation",
     "+ entry-level (in description)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "7c053e16f1094435",
@@ -4541,14 +4610,14 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
     "+ skills: Excel, digital transformation",
     "+ entry-level (in description)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "0013fdfb2d0364e2",
@@ -4562,13 +4631,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
     "+ entry-level"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "428f3abb7eca3851",
@@ -4582,7 +4651,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4602,7 +4671,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4622,7 +4691,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4642,7 +4711,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4663,7 +4732,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4684,7 +4753,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4705,7 +4774,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4725,7 +4794,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4745,7 +4814,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4765,7 +4834,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4785,7 +4854,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4805,7 +4874,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4825,7 +4894,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4845,7 +4914,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4866,7 +4935,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4886,7 +4955,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4906,7 +4975,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4926,7 +4995,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4947,7 +5016,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4968,7 +5037,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -4988,7 +5057,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -5008,7 +5077,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -5029,7 +5098,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 10,
    "score_reasons": [
@@ -5049,7 +5118,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 9,
    "score_reasons": [
@@ -5059,7 +5128,7 @@
     "+ German valued",
     "− requires Czech"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "598eb35270dd6360",
@@ -5073,7 +5142,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 9,
    "score_reasons": [
@@ -5094,14 +5163,14 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
     "+ skills: banking / financial services",
     "+ entry-level (in description)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "14da71a85fbe79e4",
@@ -5115,7 +5184,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5136,7 +5205,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5157,7 +5226,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5180,7 +5249,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5203,7 +5272,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5226,7 +5295,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5247,7 +5316,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5268,7 +5337,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5289,7 +5358,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5312,7 +5381,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5333,7 +5402,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5354,7 +5423,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5377,7 +5446,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5385,27 +5454,6 @@
     "+ entry-level (in description)",
     "+ Budapest / Hungary",
     "− implies experience: 'several years', 'strong experience'"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "ad762c2930bd02f6",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "Kis- és középvállalati ügyfélmenedzser / Eger",
-   "url": "https://karrier.erstebank.hu/allas/kis-es-kozepvallalati-ugyfelmenedzser-eger-9068/44",
-   "location": "Eger",
-   "posted": "2026-11-10",
-   "source": "hrxml",
-   "match": 0,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 8,
-   "score_reasons": [
-    "+ skills: banking / financial services",
-    "+ entry-level (in description)"
    ],
    "is_new": false
   },
@@ -5421,7 +5469,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5442,7 +5490,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5463,7 +5511,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5484,7 +5532,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5505,7 +5553,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5527,7 +5575,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 8,
    "score_reasons": [
@@ -5548,7 +5596,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 7,
    "score_reasons": [
@@ -5570,7 +5618,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 7,
    "score_reasons": [
@@ -5593,7 +5641,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 7,
    "score_reasons": [
@@ -5616,7 +5664,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 7,
    "score_reasons": [
@@ -5639,13 +5687,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
     "+ entry-level (in description)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "4a951b3fddd8a5a9",
@@ -5659,13 +5707,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
     "+ entry-level (in description)"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "6060ffc43293e25f",
@@ -5679,7 +5727,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5703,7 +5751,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5723,7 +5771,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5743,7 +5791,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5763,7 +5811,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5783,7 +5831,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5803,7 +5851,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5825,7 +5873,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5845,7 +5893,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5865,7 +5913,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5889,7 +5937,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5912,7 +5960,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5933,7 +5981,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5953,7 +6001,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5975,7 +6023,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -5995,7 +6043,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6017,7 +6065,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6037,7 +6085,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6057,7 +6105,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6077,7 +6125,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 6,
    "score_reasons": [
@@ -6097,7 +6145,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 5,
    "score_reasons": [
@@ -6105,7 +6153,7 @@
     "+ Budapest / Hungary",
     "− implies experience: 'több éves'"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "6bd6980227e5b8c0",
@@ -6119,7 +6167,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 5,
    "score_reasons": [
@@ -6142,38 +6190,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 5,
    "score_reasons": [
     "+ skills: Python, data visualisation, digital transformation",
     "+ entry-level (in description)",
     "− implies experience: 'proven track record'"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "7691010c1ce69dc0",
-   "company_id": "deloitte",
-   "company": "Deloitte",
-   "category": "Consulting",
-   "title": "Senior Consultant | SOC Engineering & Deployment | Hungary",
-   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Senior-Consultant-SOC-Engineering-Deployment-Hungary/21208",
-   "location": "",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 4,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ skills: Python, automation, migration, data visualisation +1",
-    "+ Budapest / Hungary",
-    "+ German valued",
-    "− senior title",
-    "− 3 years experience"
    ],
    "is_new": false
   },
@@ -6189,7 +6212,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 4,
    "score_reasons": [
@@ -6211,7 +6234,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 4,
    "score_reasons": [
@@ -6231,7 +6254,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6254,7 +6277,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6276,7 +6299,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6298,7 +6321,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6320,7 +6343,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 3,
    "score_reasons": [
@@ -6342,13 +6365,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
     "+ skills: digital transformation"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "c2dda30614fb38db",
@@ -6362,13 +6385,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
     "+ skills: digital transformation"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "bf9f93a2621e0deb",
@@ -6382,13 +6405,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
     "+ skills: digital transformation"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "d1dd68095edf9731",
@@ -6402,13 +6425,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
     "+ skills: digital transformation"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "09418d07b998ed0f",
@@ -6422,7 +6445,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6442,7 +6465,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6462,7 +6485,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6482,7 +6505,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6502,7 +6525,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6526,7 +6549,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6550,7 +6573,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 2,
    "score_reasons": [
@@ -6570,7 +6593,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 1,
    "score_reasons": [
@@ -6592,7 +6615,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 1,
    "score_reasons": [
@@ -6603,24 +6626,159 @@
    "is_new": false
   },
   {
-   "uid": "9f849e8739290003",
+   "uid": "630a6dca533bfe4c",
    "company_id": "citi",
    "company": "Citi",
    "category": "Finance",
    "title": "Non-Financial Risk Management Group Manager",
-   "url": "https://jobs.citi.com/job/belfast/non-financial-risk-management-group-manager/287/104434856192",
-   "location": "Multiple Locations",
+   "url": "https://jobs.citi.com/job/budapest/non-financial-risk-management-group-manager/287/104596846000",
+   "location": "Budapest, Budapest, Hungary",
    "posted": "",
    "source": "html",
    "match": 0,
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: Excel",
+    "+ Budapest / Hungary",
     "− senior title",
+    "− 10+ years experience",
     "− implies experience: 'proven experience'"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "4753eff3b59ab078",
+   "company_id": "citi",
+   "company": "Citi",
+   "category": "Finance",
+   "title": "Senior Intelligence Analyst, Assistant Vice President",
+   "url": "https://jobs.citi.com/job/budapest/senior-intelligence-analyst-assistant-vice-president/287/104598285056",
+   "location": "Budapest, Budapest, Hungary",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ title: analyst",
+    "+ skills: automation, APIs / web data, Excel, research +1",
+    "+ Budapest / Hungary",
+    "− senior title",
+    "− 5+ years experience",
+    "− implies experience: 'demonstrated experience'"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "800b3600a5da6684",
+   "company_id": "deloitte",
+   "company": "Deloitte",
+   "category": "Consulting",
+   "title": "Corporate Tax Manager",
+   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Corporate-Tax-Manager/21375",
+   "location": "",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "− senior title",
+    "− field you excluded"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "ed3d6f763aea0af7",
+   "company_id": "deloitte",
+   "company": "Deloitte",
+   "category": "Consulting",
+   "title": "Senior Advisor – R&D Incentives & Government Grants",
+   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Senior-Advisor-R-D-Incentives-Government-Grants/21412",
+   "location": "",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: economics, research, digital transformation",
+    "− senior title"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "e0256fc4e2f7529c",
+   "company_id": "erste",
+   "company": "Erste Bank Hungary",
+   "category": "Finance",
+   "title": "Szenior kis- és középvállalati ügyfélmenedzser - Budapest",
+   "url": "https://karrier.erstebank.hu/allas/szenior-kis-es-kozepvallalati-ugyfelmenedzser-budapest-9104/44",
+   "location": "Budapest",
+   "posted": "2026-12-14",
+   "source": "hrxml",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: banking / financial services",
+    "+ entry-level (in description)",
+    "+ Budapest / Hungary",
+    "− 20+ years experience",
+    "− implies experience: 'releváns szakmai tapasztalat'"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "73f10a529ecf7564",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Product Champion",
+   "url": "https://careers.formlabs.com/job/8484119/apply/?gh_jid=8484119",
+   "location": "Somerville, MA",
+   "posted": "2026-12-13",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ entry-level (in description)",
+    "− implies experience: 'demonstrated experience'"
+   ],
+   "is_new": true
+  },
+  {
+   "uid": "5a1b19e7b57ab6d9",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Product Owner",
+   "url": "https://careers.formlabs.com/job/8484118/apply/?gh_jid=8484118",
+   "location": "Somerville, MA",
+   "posted": "2026-12-13",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ entry-level (in description)",
+    "− implies experience: 'demonstrated experience'"
    ],
    "is_new": true
   },
@@ -6636,7 +6794,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6644,7 +6802,7 @@
     "− senior title",
     "− 3 years experience"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "0f6bda37163cb9f1",
@@ -6658,7 +6816,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6666,7 +6824,7 @@
     "− senior title",
     "− field you excluded"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "4a5e152d50427b8a",
@@ -6680,7 +6838,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6689,31 +6847,6 @@
     "+ Budapest / Hungary",
     "− senior title",
     "− 7+ years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "2ef736410e894819",
-   "company_id": "deloitte",
-   "company": "Deloitte",
-   "category": "Consulting",
-   "title": "Senior Consultant | Digital Procurement & Source-to-Pay (Ivalua)",
-   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Senior-Consultant-Digital-Procurement-Source-to-Pay-Ivalua/21343",
-   "location": "",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ skills: data governance, economics, migration, Excel +1",
-    "+ German valued",
-    "− senior title",
-    "− 3 years experience",
-    "− implies experience: 'experienced professional', 'previous experience in a'"
    ],
    "is_new": false
   },
@@ -6729,7 +6862,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6750,7 +6883,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6771,7 +6904,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6794,7 +6927,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6816,7 +6949,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6838,7 +6971,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6860,7 +6993,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6882,7 +7015,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6903,7 +7036,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6924,7 +7057,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6946,7 +7079,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6969,7 +7102,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -6992,7 +7125,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7013,7 +7146,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7035,7 +7168,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7056,7 +7189,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7077,7 +7210,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7098,7 +7231,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7119,7 +7252,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7140,7 +7273,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7161,7 +7294,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7182,7 +7315,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7203,7 +7336,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7224,7 +7357,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7245,7 +7378,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7269,7 +7402,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7291,7 +7424,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7314,35 +7447,12 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: automation, digital transformation",
     "− senior title"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "435b612ec7359c1c",
-   "company_id": "deloitte",
-   "company": "Deloitte",
-   "category": "Consulting",
-   "title": "Integration Engineer",
-   "url": "https://apply.deloittece.com/en_US/careers/JobDetail/Integration-Engineer/21293",
-   "location": "",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: APIs / web data",
-    "+ entry-level (in description)",
-    "+ German valued",
-    "− implies experience: 'several years', 'strong experience'"
    ],
    "is_new": false
   },
@@ -7358,7 +7468,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7382,7 +7492,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7404,7 +7514,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7426,7 +7536,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7448,7 +7558,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7456,31 +7566,6 @@
     "+ Budapest / Hungary",
     "− senior title",
     "− implies experience: 'people management'"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "658ee9ac573a0b65",
-   "company_id": "citi",
-   "company": "Citi",
-   "category": "Finance",
-   "title": "Senior Audit Manager - Cyber & Information Security",
-   "url": "https://jobs.citi.com/job/budapest/senior-audit-manager-cyber-and-information-security/287/104084027328",
-   "location": "Budapest, Budapest, Hungary",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: data quality, Excel, banking / financial services, digital transformation",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− 10+ years experience",
-    "− implies experience: 'people management', 'proven ability'",
-    "− field you excluded"
    ],
    "is_new": false
   },
@@ -7496,7 +7581,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7517,7 +7602,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7538,7 +7623,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7565,7 +7650,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7586,7 +7671,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7609,7 +7694,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7632,7 +7717,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7655,7 +7740,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7675,7 +7760,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7696,7 +7781,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7717,7 +7802,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7738,7 +7823,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7759,7 +7844,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7768,6 +7853,30 @@
     "− senior title",
     "− 3 years experience",
     "− field you excluded"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "b393870c0782aa4b",
+   "company_id": "ey",
+   "company": "EY",
+   "category": "Consulting",
+   "title": "Senior Global Immigration Consultant",
+   "url": "https://careers.ey.com/ey/job/Budapest-Senior-Global-Immigration-Consultant-1132/1460938433/",
+   "location": "Budapest, HU, 1132",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ title: consultant",
+    "+ skills: migration, APIs / web data, Excel, research +1",
+    "+ Budapest / Hungary",
+    "− senior title",
+    "− implies experience: 'people management'"
    ],
    "is_new": false
   },
@@ -7783,7 +7892,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7806,7 +7915,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7828,7 +7937,7 @@
    "source": "greenhouse",
    "match": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7850,7 +7959,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7859,30 +7968,6 @@
     "− senior title",
     "− 5+ years experience",
     "− field you excluded"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "ab7673fc4a6d4025",
-   "company_id": "ey",
-   "company": "EY",
-   "category": "Consulting",
-   "title": "Senior Környezetvédelmi Tanácsadó",
-   "url": "https://careers.ey.com/ey/job/Budapest-Senior-K%C3%B6rnyezetv%C3%A9delmi-Tan%C3%A1csad%C3%B3-1132/1458338533/",
-   "location": "Budapest, HU, 1132",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ title: consultant",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− 25+ years experience",
-    "− implies experience: 'releváns szakmai tapasztalat'"
    ],
    "is_new": false
   },
@@ -7898,7 +7983,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7922,7 +8007,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7943,7 +8028,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7963,7 +8048,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -7986,7 +8071,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8010,7 +8095,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8034,7 +8119,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8054,7 +8139,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8075,7 +8160,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8096,7 +8181,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8117,7 +8202,7 @@
    "source": "browser",
    "match": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8141,7 +8226,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [],
@@ -8159,7 +8244,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8181,7 +8266,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [],
@@ -8199,7 +8284,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8222,7 +8307,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [],
@@ -8240,7 +8325,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8264,7 +8349,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8273,6 +8358,30 @@
     "+ Budapest / Hungary",
     "− senior title",
     "− implies experience: 'demonstrated experience', 'experienced professional'"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "d72861e24d64bcd5",
+   "company_id": "citi",
+   "company": "Citi",
+   "category": "Finance",
+   "title": "Global Data Security Engineering Lead Analyst",
+   "url": "https://jobs.citi.com/job/budapest/global-data-security-engineering-lead-analyst/287/103109852880",
+   "location": "Budapest, Budapest, Hungary",
+   "posted": "",
+   "source": "html",
+   "match": 0,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ title: analyst",
+    "+ skills: Python, automation, Excel, research",
+    "+ Budapest / Hungary",
+    "− senior title",
+    "− 6+ years experience"
    ],
    "is_new": false
   },
@@ -8288,7 +8397,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8310,7 +8419,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8334,7 +8443,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8354,11 +8463,11 @@
    "title": "Mechanical Project Manager",
    "url": "https://careers.formlabs.com/job/8405970/apply/?gh_jid=8405970",
    "location": "Somerville, MA",
-   "posted": "2026-11-24",
+   "posted": "2026-12-14",
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8379,7 +8488,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8401,7 +8510,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8422,7 +8531,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8445,7 +8554,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8469,7 +8578,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8489,7 +8598,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8511,7 +8620,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8532,7 +8641,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8554,7 +8663,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8577,7 +8686,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8600,7 +8709,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8626,7 +8735,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8649,7 +8758,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8672,7 +8781,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8695,7 +8804,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8718,7 +8827,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8741,7 +8850,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8765,7 +8874,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8791,7 +8900,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8800,6 +8909,50 @@
     "− senior title",
     "− 5+ years experience",
     "− field you excluded"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "e280f5ef788f8935",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Commodity Manager - Photopolymers",
+   "url": "https://careers.formlabs.com/job/8372071/apply/?gh_jid=8372071",
+   "location": "Boston, MA",
+   "posted": "2026-12-14",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: Python, economics, data visualisation, Excel +1",
+    "− senior title",
+    "− 5+ years experience"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "7fb14dcd94386228",
+   "company_id": "formlabs",
+   "company": "Formlabs",
+   "category": "Data/AI/Tech",
+   "title": "Commodity Manager - Photopolymers",
+   "url": "https://careers.formlabs.com/job/8368295/apply/?gh_jid=8368295",
+   "location": "Somerville, MA",
+   "posted": "2026-12-14",
+   "source": "greenhouse",
+   "match": 0,
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: Python, economics, data visualisation, Excel +1",
+    "− senior title",
+    "− 5+ years experience"
    ],
    "is_new": false
   },
@@ -8815,7 +8968,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8837,7 +8990,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8859,7 +9012,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -8882,105 +9035,13 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: digital transformation",
     "+ entry-level",
     "− requires Polish"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "e280f5ef788f8935",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Supply Chain Engineer",
-   "url": "https://careers.formlabs.com/job/8372071/apply/?gh_jid=8372071",
-   "location": "Boston, MA",
-   "posted": "2026-11-12",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: Python, economics, data visualisation, Excel +1",
-    "+ entry-level (in description)",
-    "− 5+ years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "7fb14dcd94386228",
-   "company_id": "formlabs",
-   "company": "Formlabs",
-   "category": "Data/AI/Tech",
-   "title": "Supply Chain Engineer",
-   "url": "https://careers.formlabs.com/job/8368295/apply/?gh_jid=8368295",
-   "location": "Somerville, MA",
-   "posted": "2026-12-03",
-   "source": "greenhouse",
-   "match": 0,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: Python, economics, data visualisation, Excel +1",
-    "+ entry-level (in description)",
-    "− 5+ years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "66d4f55c39d8e02a",
-   "company_id": "ey",
-   "company": "EY",
-   "category": "Consulting",
-   "title": "Manager - Forensics & Integrity Services",
-   "url": "https://careers.ey.com/ey/job/Budapest-Manager-Forensics-&-Integrity-Services-1132/1433013833/",
-   "location": "Budapest, HU, 1132",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− 5+ years experience",
-    "− implies experience: 'releváns szakmai tapasztalat'"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "c63d03e14bd33ce7",
-   "company_id": "ey",
-   "company": "EY",
-   "category": "Consulting",
-   "title": "Manager - Tax Reporting and Compliance",
-   "url": "https://careers.ey.com/ey/job/Budapest-Manager-Tax-Reporting-and-Compliance-1132/1435666133/",
-   "location": "Budapest, HU, 1132",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: Excel, digital transformation",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− 5+ years experience",
-    "− implies experience: 'experience managing team'",
-    "− field you excluded"
    ],
    "is_new": false
   },
@@ -8996,7 +9057,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9020,7 +9081,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9043,7 +9104,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9067,7 +9128,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9089,7 +9150,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9113,7 +9174,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9122,6 +9183,28 @@
     "+ entry-level (in description)",
     "+ Budapest / Hungary",
     "− implies experience: 'experienced professional'",
+    "− field you excluded"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "4b33f62281717ad2",
+   "company_id": "ey",
+   "company": "EY",
+   "category": "Consulting",
+   "title": "Accounting Assistant (Accounting Compliance and Reporting Team)",
+   "url": "https://careers.ey.com/ey/job/Budapest-Accounting-Assistant-%28Accounting-Compliance-and-Reporting-Team%29-1132/1424236633/",
+   "location": "Budapest, HU, 1132",
+   "posted": "",
+   "source": "html",
+   "match": 1,
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: economics, Excel",
+    "+ Budapest / Hungary",
     "− field you excluded"
    ],
    "is_new": false
@@ -9138,7 +9221,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9163,7 +9246,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9188,13 +9271,37 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: data governance, statistics, Excel",
     "+ entry-level",
     "+ Budapest / Hungary",
+    "− field you excluded"
+   ],
+   "is_new": false
+  },
+  {
+   "uid": "44515419798d278e",
+   "company_id": "ey",
+   "company": "EY",
+   "category": "Consulting",
+   "title": "Junior könyvelő - Budapest",
+   "url": "https://careers.ey.com/ey/job/Budapest-Junior-k%C3%B6nyvel%C5%91-Budapest-1132/1424240933/",
+   "location": "Budapest, HU, 1132",
+   "posted": "",
+   "source": "html",
+   "match": 1,
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-14",
+   "active": 1,
+   "score": 0,
+   "score_reasons": [
+    "+ skills: Excel",
+    "+ entry-level",
+    "+ Budapest / Hungary",
+    "− implies experience: 'releváns szakmai tapasztalat'",
     "− field you excluded"
    ],
    "is_new": false
@@ -9211,7 +9318,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9219,30 +9326,6 @@
     "+ Budapest / Hungary",
     "− senior title",
     "− 5+ years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "b0c29b962f7f59c5",
-   "company_id": "ey",
-   "company": "EY",
-   "category": "Consulting",
-   "title": "Senior Accountant",
-   "url": "https://careers.ey.com/ey/job/Budapest-Senior-Accountant-1132/1424020233/",
-   "location": "Budapest, HU, 1132",
-   "posted": "",
-   "source": "html",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: economics",
-    "+ Budapest / Hungary",
-    "− senior title",
-    "− 3 years experience",
-    "− implies experience: 'experienced professional'"
    ],
    "is_new": false
   },
@@ -9258,7 +9341,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9284,7 +9367,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9309,7 +9392,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9331,7 +9414,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9358,7 +9441,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9383,7 +9466,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9406,7 +9489,7 @@
    "source": "html",
    "match": 1,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9415,29 +9498,6 @@
     "+ entry-level (in description)",
     "+ Budapest / Hungary",
     "− field you excluded"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "2fccaba263949d81",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "DevOps mérnök - Befektetési Zrt.",
-   "url": "https://karrier.erstebank.hu/allas/devops-mernok-befektetesi-zrt-8967/44",
-   "location": "Budapest",
-   "posted": "2026-08-27",
-   "source": "hrxml",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: automation, banking / financial services, digital transformation",
-    "+ entry-level (in description)",
-    "+ Budapest / Hungary",
-    "− 20+ years experience"
    ],
    "is_new": false
   },
@@ -9453,7 +9513,7 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9476,36 +9536,13 @@
    "source": "hrxml",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
     "+ skills: banking / financial services",
     "+ entry-level (in description)",
     "− 3 years experience"
-   ],
-   "is_new": false
-  },
-  {
-   "uid": "8a15d8c470eb21f2",
-   "company_id": "erste",
-   "company": "Erste Bank Hungary",
-   "category": "Finance",
-   "title": "Rendszerüzemeltető – Erste Nyugdíjpénztár",
-   "url": "https://karrier.erstebank.hu/allas/rendszeruzemelteto-erste-nyugdijpenztar-9038/44",
-   "location": "Budapest",
-   "posted": "2026-10-13",
-   "source": "hrxml",
-   "match": 0,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
-   "active": 1,
-   "score": 0,
-   "score_reasons": [
-    "+ skills: banking / financial services, digital transformation",
-    "+ entry-level (in description)",
-    "+ Budapest / Hungary",
-    "− 20+ years experience"
    ],
    "is_new": false
   },
@@ -9521,7 +9558,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9542,7 +9579,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9564,7 +9601,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9587,7 +9624,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9607,7 +9644,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9627,7 +9664,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9650,7 +9687,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9671,7 +9708,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9693,7 +9730,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9714,7 +9751,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9735,7 +9772,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9759,7 +9796,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9781,7 +9818,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9804,7 +9841,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9828,7 +9865,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9851,7 +9888,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9872,7 +9909,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9893,7 +9930,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9915,7 +9952,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9937,7 +9974,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9957,7 +9994,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9977,7 +10014,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -9998,7 +10035,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10019,7 +10056,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10040,7 +10077,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10063,7 +10100,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10086,7 +10123,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10108,7 +10145,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10129,7 +10166,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10152,7 +10189,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10173,7 +10210,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10196,7 +10233,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10218,7 +10255,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10239,7 +10276,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10263,7 +10300,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10284,7 +10321,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10305,7 +10342,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10329,7 +10366,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10351,7 +10388,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10371,7 +10408,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10392,7 +10429,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10413,7 +10450,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10436,7 +10473,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10457,7 +10494,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10478,7 +10515,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10499,7 +10536,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10521,7 +10558,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10543,7 +10580,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10564,7 +10601,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10586,7 +10623,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10609,7 +10646,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10631,7 +10668,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10652,7 +10689,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10675,7 +10712,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10696,7 +10733,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10718,7 +10755,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10740,7 +10777,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10763,7 +10800,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10784,7 +10821,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10805,7 +10842,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10826,7 +10863,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10847,7 +10884,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10870,7 +10907,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10891,7 +10928,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10912,7 +10949,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10934,7 +10971,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10955,7 +10992,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -10978,7 +11015,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11000,7 +11037,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11022,7 +11059,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11043,7 +11080,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11064,7 +11101,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11088,7 +11125,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11112,7 +11149,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11135,7 +11172,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11159,7 +11196,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11183,7 +11220,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11207,7 +11244,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11230,7 +11267,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11253,7 +11290,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11276,7 +11313,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11298,7 +11335,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11321,7 +11358,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11342,7 +11379,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11365,7 +11402,7 @@
    "source": "greenhouse",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11388,7 +11425,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11411,7 +11448,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11434,7 +11471,7 @@
    "source": "html",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
@@ -11458,7 +11495,7 @@
    "source": "browser",
    "match": 0,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "active": 1,
    "score": 0,
    "score_reasons": [
