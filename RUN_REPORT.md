@@ -1,9 +1,9 @@
-# Job radar – run 2026-12-14T223554Z
+# Job radar – run 2026-12-16T155750Z
 
 - Sources checked: **43** (ok 39, warnings 0, failed 4)
-- New postings: **15** (matching your filters: **2**)
-- Postings closed since last run: 19
-- Job pages read for scoring: 15
+- New postings: **8** (matching your filters: **1**)
+- Postings closed since last run: 29
+- Job pages read for scoring: 7
 
 ## Top 15 open postings by score
 
@@ -12,6 +12,7 @@
 | 60 | ECB | [Traineeships in Banking Supervision - Data profile](https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Data-profile/15694) | + title: data (other) · + skills: Python, statistics, econometrics / causal inference, international relations +5 · + entry-level · + remote / EU-wide · + German valued |
 | 56 | Erste Bank Hungary | [Innovációs & AI Portfólió Menedzser](https://karrier.erstebank.hu/allas/innovacios-ai-portfolio-menedzser-9090/44) | + title: AI / ML · + skills: machine learning, data visualisation, research, banking / financial services +1 · + entry-level (in description) · + Budapest / Hungary |
 | 49 | Citi | [Operations Support Analyst](https://jobs.citi.com/job/budapest/operations-support-analyst/287/104448990400) | + title: analyst · + skills: automation, economics, derivatives / ISDA, data visualisation +2 · + entry-level (in description) · + Budapest / Hungary |
+| 48 | Citi | [Technology - Cybersecurity, Summer Analyst, Hungary - Budapest, 2027](https://jobs.citi.com/job/budapest/technology-cybersecurity-summer-analyst-hungary-budapest-2027/287/102849942800) | + title: analyst · + skills: Python, automation, Excel, banking / financial services +1 · + entry-level (in description) · + Budapest / Hungary |
 | 47 | ECB | [Traineeship in the Prices and Costs Division](https://talent.ecb.europa.eu/careers/JobDetail/Traineeship-in-the-Prices-and-Costs-Division/15657) | + skills: Python, NLP, machine learning, LLMs / GenAI +11 · + entry-level · + remote / EU-wide · + German valued · − implies experience: 'experienced economist' |
 | 45 | Citi | [Cash & Collateral Management Intermediate Analyst](https://jobs.citi.com/job/budapest/cash-and-collateral-management-intermediate-analyst/287/104075000384) | + title: analyst · + skills: data quality, derivatives / ISDA, Excel, banking / financial services · + entry-level (in description) · + Budapest / Hungary |
 | 44 | BlackRock | [Analyst, Sustainable Investing Research and Analytics, BlackRock Investment Institute](https://careers.blackrock.com/job/budapest/analyst-sustainable-investing-research-and-analytics-blackrock-investment-institute/45831/103520748688) | + title: analyst · + skills: Python, machine learning, statistics, international relations +3 · + entry-level (in description) · + Budapest / Hungary · − implies experience: 'experienced professional' |
@@ -23,14 +24,12 @@
 | 39 | Citi | [Valuation Control Intermediate Analyst](https://jobs.citi.com/job/budapest/valuation-control-intermediate-analyst/287/102161045168) | + title: analyst · + skills: economics, Excel · + entry-level (in description) · + Budapest / Hungary |
 | 39 | EY | [Global Immigration Consultant](https://careers.ey.com/ey/job/Budapest-Global-Immigration-Consultant-1132/1086956301/) | + title: consultant · + skills: migration, APIs / web data, Excel, research +1 · + Budapest / Hungary |
 | 38 | PwC | [AI Model Validation Expert](https://jobs-cee.pwc.com/hu/hu/job/709199WD/AI-Model-Validation-Expert) | + title: AI / ML · + Budapest / Hungary · − title only (page not read) |
-| 38 | PwC | [Junior Cybersecurity Tanácsadó](https://jobs-cee.pwc.com/hu/hu/job/767408WD/Junior-Cybersecurity-Tanácsadó) | + title: consultant · + entry-level · + Budapest / Hungary · − title only (page not read) |
 
 ## New matching postings
 
 | Score | Company | Title | Why |
 |---|---|---|---|
-| 36 | Erste Bank Hungary | [Bankfióki hitelezési tanácsadó - Árkád](https://karrier.erstebank.hu/allas/bankfioki-hitelezesi-tanacsado-arkad-9091/44) | + title: consultant · + skills: banking / financial services · + entry-level (in description) · + Budapest / Hungary |
-| 26 | Erste Bank Hungary | [Bankfióki tanácsadó - Kálvin tér](https://karrier.erstebank.hu/allas/bankfioki-tanacsado-kalvin-ter-9109/44) | + title: consultant · + skills: banking / financial services · + entry-level (in description) · + Budapest / Hungary · − implies experience: 'releváns szakmai tapasztalat' |
+| 20 | PwC | [Indítsd nálunk a karriered! (Graduate Future Potentials)](https://jobs-cee.pwc.com/hu/hu/job/381433WD/Indítsd-nálunk-a-karriered!-Graduate-Future-Potentials) | + entry-level · + Budapest / Hungary · − title only (page not read) |
 
 ## Sources needing attention
 
