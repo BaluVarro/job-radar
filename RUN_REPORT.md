@@ -1,9 +1,9 @@
-# Job radar – run 2026-12-25T121128Z
+# Job radar – run 2026-12-28T141414Z
 
-- Sources checked: **43** (ok 38, warnings 1, failed 4)
-- New postings: **1** (matching your filters: **0**)
-- Postings closed since last run: 10
-- Job pages read for scoring: 1
+- Sources checked: **43** (ok 39, warnings 0, failed 4)
+- New postings: **2** (matching your filters: **1**)
+- Postings closed since last run: 9
+- Job pages read for scoring: 2
 
 ## Top 15 open postings by score
 
@@ -27,7 +27,9 @@
 
 ## New matching postings
 
-_None this run._
+| Score | Company | Title | Why |
+|---|---|---|---|
+| 25 | Deloitte | [Workday Integration Consultant / Hungary](https://apply.deloittece.com/en_US/careers/JobDetail/Workday-Integration-Consultant-Hungary/21510) | + title: consultant · + skills: automation, APIs / web data, Excel · + Budapest / Hungary · − implies experience: 'experienced professional' |
 
 ## Sources needing attention
 
@@ -36,5 +38,4 @@ _None this run._
 | PwC (graduate programmes) | error | 0 | RetryError: HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pw |
 | E.ON Hungary | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://careers.eon.com/magyarorszag/go/Hungary-Careers/3728101/ |
 | KSH (Central Statistical Office) | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.ksh.hu/docs/hun/allas/ |
-| HÉTFA Research Institute | warn | 0 | dropped_to_zero |
 | OECD | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.oecd.org/careers/ |
