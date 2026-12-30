@@ -1,9 +1,9 @@
-# Job radar – run 2026-12-28T141414Z
+# Job radar – run 2026-12-30T124927Z
 
-- Sources checked: **43** (ok 39, warnings 0, failed 4)
-- New postings: **2** (matching your filters: **1**)
+- Sources checked: **43** (ok 37, warnings 1, failed 5)
+- New postings: **3** (matching your filters: **1**)
 - Postings closed since last run: 9
-- Job pages read for scoring: 2
+- Job pages read for scoring: 3
 
 ## Top 15 open postings by score
 
@@ -29,13 +29,15 @@
 
 | Score | Company | Title | Why |
 |---|---|---|---|
-| 25 | Deloitte | [Workday Integration Consultant / Hungary](https://apply.deloittece.com/en_US/careers/JobDetail/Workday-Integration-Consultant-Hungary/21510) | + title: consultant · + skills: automation, APIs / web data, Excel · + Budapest / Hungary · − implies experience: 'experienced professional' |
+| 23 | Deloitte | [Workday Functional Consultant - Absence / Time Tracking / Budapest](https://apply.deloittece.com/en_US/careers/JobDetail/Workday-Functional-Consultant-Absence-Time-Tracking-Budapest/21519) | + title: consultant · + skills: automation, APIs / web data · + Budapest / Hungary · − implies experience: 'experienced consultant' |
 
 ## Sources needing attention
 
 | Company | Status | Found | Issue |
 |---|---|---|---|
+| EY | error | 0 | ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?locatio |
 | PwC (graduate programmes) | error | 0 | RetryError: HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pw |
 | E.ON Hungary | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://careers.eon.com/magyarorszag/go/Hungary-Careers/3728101/ |
 | KSH (Central Statistical Office) | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.ksh.hu/docs/hun/allas/ |
+| HÉTFA Research Institute | warn | 0 | dropped_to_zero |
 | OECD | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.oecd.org/careers/ |
