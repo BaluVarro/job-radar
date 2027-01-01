@@ -1,9 +1,9 @@
-# Job radar – run 2026-12-30T124927Z
+# Job radar – run 2027-01-01T133827Z
 
-- Sources checked: **43** (ok 37, warnings 1, failed 5)
-- New postings: **3** (matching your filters: **1**)
-- Postings closed since last run: 9
-- Job pages read for scoring: 3
+- Sources checked: **43** (ok 38, warnings 0, failed 5)
+- New postings: **0** (matching your filters: **0**)
+- Postings closed since last run: 11
+- Job pages read for scoring: 0
 
 ## Top 15 open postings by score
 
@@ -27,17 +27,14 @@
 
 ## New matching postings
 
-| Score | Company | Title | Why |
-|---|---|---|---|
-| 23 | Deloitte | [Workday Functional Consultant - Absence / Time Tracking / Budapest](https://apply.deloittece.com/en_US/careers/JobDetail/Workday-Functional-Consultant-Absence-Time-Tracking-Budapest/21519) | + title: consultant · + skills: automation, APIs / web data · + Budapest / Hungary · − implies experience: 'experienced consultant' |
+_None this run._
 
 ## Sources needing attention
 
 | Company | Status | Found | Issue |
 |---|---|---|---|
-| EY | error | 0 | ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?locatio |
 | PwC (graduate programmes) | error | 0 | RetryError: HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pw |
 | E.ON Hungary | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://careers.eon.com/magyarorszag/go/Hungary-Careers/3728101/ |
 | KSH (Central Statistical Office) | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.ksh.hu/docs/hun/allas/ |
-| HÉTFA Research Institute | warn | 0 | dropped_to_zero |
 | OECD | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.oecd.org/careers/ |
+| OSCE | error | 0 | HTTPError: 403 Client Error: Forbidden for url: https://jobs.osce.org/ |
